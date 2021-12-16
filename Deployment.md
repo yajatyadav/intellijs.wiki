@@ -2,7 +2,7 @@
 
 We will use AWS to deploy.
 
-To Update Repu:
+To Update Deployed Website With Newly Pushed Changes:
 
 Stop service file: sudo systemctl stop intellijs
 <br>Stop main project: sudo stop /home/ubuntu/intellijs/target/serving-web-content-0.0.1-SNAPSHOT.jar
