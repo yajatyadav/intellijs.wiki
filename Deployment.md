@@ -1,33 +1,26 @@
 # Deployment Guide
 
-The Raspberry Pi is a very cheap computer that runs Linux, but it also provides a set of GPIO (general purpose input/output) pins, allowing you to control electronic components for physical computing and explore the Internet of Things (IoT). We will use a Raspberry Pi to deploy our project and host it on the internet. AWS sucks.
+We will use AWS to deploy.
 
-[Link to Raspberry Pi Purchase Kit on Amazon](https://www.amazon.com/CanaKit-Raspberry-Pi-Extreme-Kit/dp/B08B6G2RFG/ref=sr_1_3?keywords=raspberry+pi&qid=1638463441&sr=8-3)
-
-## Raspberry Pi Purchase and Setup
+## AWS Setup
 
 <details>
-  <summary>Raspberry Pi Purchase</summary>
+  <summary>AWS Setup</summary>
 
-### 4GB Model is Recommended
+### Make an AWS Account
  
-<li> Raspberry Pi 4 4GB Model B with 1.5GHz 64-bit quad-core CPU (4GB RAM) </li>
-<li> 32GB Samsung EVO+ Micro SD Card (Class 10) Pre-loaded with NOOBS, USB MicroSD Card Reader </li>
-<li> Raspberry Pi 4 Case </li>
-<li> 3.5A USB-C Raspberry Pi 4 Power Supply (US Plug) with Noise Filter</li>
-<li> Set of Heat Sinks </li>
-<li> Micro HDMI to Full HDMI Cable - 6 foot (Supports up to 4K 60p) </li>
-<li> USB-C PiSwitch (On/Off Power Switch for Raspberry Pi 4) </li>
+<li> Choose an Amazon Machine Image (AMI)Cancel and Exit
+<li> Choose an Instance Type
+<li> Configure Instance Details Stick with default. Your will launch a single instance of the AMI by using defaults
+<li> Add Storage Stick with default. Your instance will be launched with 8gb of storage.
+<li> Add Tags, Tag your Amazon EC2 resources. This is not required but you could name your volume for future identification.
+<li> Configure Security Group. A security group is a set of firewall rules that control the traffic for your instance. On this page, you can add rules to allow specific traffic to reach your instance. In this example, a web server is setup to allow Internet traffic to reach EC2 instance, this allows unrestricted access to the HTTP and HTTPS ports. Also, this example restricts SSH from my IP.
+<li> Before you leave your ADMIN session on AWS go to EC2 running instances and find your IPV4 address.
+<li> Start a terminal session on you localhost.
 
-Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS: 1. One time cost  2. All kinds of tinker projects in IOT realm can be performed using GPIO pins.  As for purchase options, CanaKit (my prefered) has options on Amazon that meet the bulleted list of requirements. There is a new option on raspberrypi.org that describes RPi as built into a keybaord (could be bulky in my use cases). 
 </details>
 
-<details>
-  <summary>Click for Raspberry Pi 4 OS and Software</summary>
-
-RPi OS deployment preparation: RPi with NOOBS installed on SSD is very simple.  At boot select Raspberry Pi OS and you are on your way.  Since this will be private IP host on your home network, ultimately Port Forwarding is required to make your machine visible to the Internet. 
-
-VNC Viewer can connect to the RPi for desktop display.  This is a full desktop remote display tool, SSH is a terminal only option.  RealVNC lets you share full desktop with cohorts.  If you reboot RPi, you need a monitor connected at reboot to maintain VNC screen share functionality.  Reboot will cause screen buffer not to be recognized unless HDMI is present.  There may be a dummy (mini) HDMI plug that could overcomee this issue.  Otherwise, after setup your RPi could be headless.
+<Notes>
 </details>
 
 
