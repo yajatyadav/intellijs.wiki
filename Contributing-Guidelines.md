@@ -11,3 +11,8 @@ We welcome contributions to our project, but request the proper procedure is fol
 
 Note: edit to fit our new project - this was written for our old one
 GitHub admin - Ak P.
+
+1) Yes! we created a  .gitignore at the start of the project so that future problem can be avoided. 
+2) We assigned different aspects to different people so that we wouldn't have conflicts with the repo. 
+3) we haven't considered any techniques yet; this will be done in the future 
+4) Planning and calibration is key, we plan on communicating with each other so no conflicts arise. 
