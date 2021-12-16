@@ -8,3 +8,6 @@ In order to avoid problems, each person will work off of a branch and then ensur
 
 ### How to contribute
 We welcome contributions to our project, but request the proper procedure is followed.  To correctly open a pull request, create a new branch
+
+Note: edit to fit our new project - this was written for our old one
+GitHub admin - Ak P.
