@@ -5,11 +5,11 @@ We will use AWS to deploy.
 To Update Repu:
 
 Stop service file: sudo systemctl stop intellijs
-Stop main project: sudo stop /home/ubuntu/intellijs/target/serving-web-content-0.0.1-SNAPSHOT.jar
-Pull changes: sudo git pull
-Start project again: sudo mvn package
-Start project: sudo java -jar /home/ubuntu/intellijs/target/serving-web-content-0.0.1-SNAPSHOT.jar
-Restart service file: sudo systemctl start intellijs
+<br>Stop main project: sudo stop /home/ubuntu/intellijs/target/serving-web-content-0.0.1-SNAPSHOT.jar
+<br>Pull changes: sudo git pull
+<br>Start project again: sudo mvn package
+<br>Start project: sudo java -jar /home/ubuntu/intellijs/target/serving-web-content-0.0.1-SNAPSHOT.jar
+<br>Restart service file: sudo systemctl start intellijs
 
 ## AWS Setup
 
