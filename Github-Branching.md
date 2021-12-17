@@ -1,12 +1,4 @@
-About branches
-In this article
-About branches
-About the default branch
-Working with branches
-Working with protected branches
-Further reading
-Use a branch to isolate development work without affecting other branches in the repository. Each repository has one default branch, and can have multiple other branches. You can merge a branch into another branch using a pull request.
-About branches
+A
 
 Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.
 
