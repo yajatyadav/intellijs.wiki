@@ -28,7 +28,7 @@ You can see all of the many options with git pull in git-scm's documentation.
 
 Examples of git pull
 Working on a Branch
-If you're already working on a branch, it is a good idea to run git pull before starting work and introducing new commits. Even if you take a small break from development, there's a chance that one of your collaborators has made changes to your branch. This change could even come from updating your branch with new changes from master.
+**If you're already working on a branch, it is a good idea to run git pull before starting work and introducing new commits. Even if you take a small break from development, there's a chance that one of your collaborators has made changes to your branch. This change could even come from updating your branch with new changes from master.**
 
 It is always a good idea to run git status - especially before git pull. Changes that are not committed can be overwritten during a git pull. Or, they can block the git merge portion of the git pull from executing. If you have files that are changed, but not committed, and the changes on the remote also change those same parts of the same file, Git must make a choice. Since they are not committed changes, there is no possibility for a merge conflict. Git will either overwrite the changes in your working or staging directories, or the merge will not complete, and you will not be able to include any of the updates from the remote.
 
@@ -37,7 +37,7 @@ If this happens, use git status to identify what changes are causing the problem
 Keep master up to date
 Keeping the master branch up to date is generally a good idea.
 
-For example, let's say you have cloned a repository. After you clone, someone merges a branch into master. Then, you'd like to create a new branch to do some work. If you create your branch off of master before operating git pull, your branch will not have the most recent changes. You could accidentally introduce a conflict, or duplicate changes. By running git pull before you create a brach, you can be sure that you will be working with the most recent information.
+**For example, let's say you have cloned a repository. After you clone, someone merges a branch into master. Then, you'd like to create a new branch to do some work. If you create your branch off of master before operating git pull, your branch will not have the most recent changes. You could accidentally introduce a conflict, or duplicate changes. By running git pull before you create a brach, you can be sure that you will be working with the most recent information.**
 
 Undo A git pull
 To effectively "undo" a git pull, you cannot undo the git fetch - but you can undo the git merge that changed your local working branch.
