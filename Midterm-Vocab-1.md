@@ -29,3 +29,31 @@
 **Wrapper Class**
 ![](https://cdn.discordapp.com/attachments/859634521434882078/933591691288510464/unknown.png)
 
+**Concatenation**
+
+**Truth Table**
+
+**Accessor Method, Mutator Method**
+
+**Object superclass methods**
+
+**Big O Notation (Hash map, Binary Search, Single loop, Nested Loop)**
+* Loop : O(n) - time dependent on number of iterations (times a constant)
+* Nested loop: O(n2) - time dependent on number of iterations ^ 2 (times a constant)
+* Hash map: O(1)- the hash function is constant, so finding the location of where a certain item and looking up the value is will be O(1)
+* Binary search: O(log n) - As the number of items in an array doubles, one extra split is added. Since scaling by  powers of 2 (exponential) causes a linear increase, the complexity is log n
+
+**Overloading a Method**
+
+**Abstract Class, Abstract Method**
+
+**Subclass Constructor, super Keyword**
+* Super keyword is used to refer to parent classes’ variables of the same name
+* Super can also be used to call parent class methods with the same name
+* Super also used to call parent class constructor (can chose which constructor if multiple available)
+* Compiler implicitly adds a no-argument super constructor in a child class’s constructor
+* * Can be manually changed, ex: super(15), super(“hi”)
+
+
+
+
