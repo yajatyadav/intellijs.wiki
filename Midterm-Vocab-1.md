@@ -30,22 +30,32 @@
 ![](https://cdn.discordapp.com/attachments/859634521434882078/933591691288510464/unknown.png)
 
 **Concatenation**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933594530526134272/unknown.png)
 
 **Truth Table**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933594434371739648/unknown.png)
 
 **Accessor Method, Mutator Method**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933594682376728597/unknown.png)
 
 **Object superclass methods**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933594766262804550/unknown.png)
+
+**Comparing Objects**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933594913944260718/unknown.png)
 
 **Big O Notation (Hash map, Binary Search, Single loop, Nested Loop)**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933595083008266260/unknown.png)
 * Loop : O(n) - time dependent on number of iterations (times a constant)
 * Nested loop: O(n2) - time dependent on number of iterations ^ 2 (times a constant)
 * Hash map: O(1)- the hash function is constant, so finding the location of where a certain item and looking up the value is will be O(1)
 * Binary search: O(log n) - As the number of items in an array doubles, one extra split is added. Since scaling by  powers of 2 (exponential) causes a linear increase, the complexity is log n
 
 **Overloading a Method**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933595170795057232/unknown.png)
 
 **Abstract Class, Abstract Method**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933595262709022720/unknown.png)
 
 **Subclass Constructor, super Keyword**
 * Super keyword is used to refer to parent classes’ variables of the same name
