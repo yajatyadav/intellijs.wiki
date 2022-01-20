@@ -67,6 +67,26 @@
 * Hash map: O(1)- the hash function is constant, so finding the location of where a certain item and looking up the value is will be O(1)
 * Binary search: O(log n) - As the number of items in an array doubles, one extra split is added. Since scaling by  powers of 2 (exponential) causes a linear increase, the complexity is log n
 
+**Comparing Numbers**
+
+![](https://media.discordapp.net/attachments/933718247239483392/933718920056164382/unknown.png)
+
+**While vs Do-While Loops**
+
+![](https://cdn.discordapp.com/attachments/933718247239483392/933719271421382697/unknown.png)
+
+**Random (and Math)**
+
+![](https://cdn.discordapp.com/attachments/933718247239483392/933719587449622528/unknown.png)
+
+**Casting for Division**
+
+![](https://cdn.discordapp.com/attachments/933718247239483392/933719958947504138/unknown.png)
+
+**Casting for Truncation and Rounding**
+
+![](https://cdn.discordapp.com/attachments/933718247239483392/933720339547029534/unknown.png)
+
 **Overloading a Method**
 
 ![](https://cdn.discordapp.com/attachments/859634521434882078/933595170795057232/unknown.png)
