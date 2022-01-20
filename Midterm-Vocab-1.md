@@ -54,6 +54,24 @@
 * Compiler implicitly adds a no-argument super constructor in a child class’s constructor
 * * Can be manually changed, ex: super(15), super(“hi”)
 
+**Late binding of object**
+* Can do so as long as the new class “is a” declared type , ex: Chicken is a Animal (Animal is the superclass)
+* During compile-time, methods in the declared type are checked
+* At run-time, method in the actual object is executed
+
+**Web API, REST, Fetch, Async, Request, Response**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933593459753889812/unknown.png)
+
+**CRUD**
+![](https://cdn.discordapp.com/attachments/859634521434882078/933593620014067742/unknown.png)
+![](https://cdn.discordapp.com/attachments/859634521434882078/933593736066269215/unknown.png)
+![](https://cdn.discordapp.com/attachments/859634521434882078/933593857680085062/unknown.png)
+![](https://cdn.discordapp.com/attachments/859634521434882078/933593949761855499/unknown.png)
+![](https://cdn.discordapp.com/attachments/859634521434882078/933594039549329508/unknown.png)
+
+
+
+
 
 
 
