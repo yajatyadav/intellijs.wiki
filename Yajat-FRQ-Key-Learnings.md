@@ -25,7 +25,24 @@ else {
 }
 
 public void message(){
-if (rsvp == true){option1 = "Thanks for attending. You will be served ";if (selection == 1){option1 = option1 + "beef.";}else if (selection == 2){option1 = option1 + "chicken.";}else if (selection == 3){option1 = option1 + "pasta.";}else {option1 = option1 + "fish.";}}else {option1 = "Sorry you can't make it.";}
+if (rsvp == true){
+option1 = "Thanks for attending. You will be served ";
+if (selection == 1){
+option1 = option1 + "beef.";
+}
+else if (selection == 2){
+option1 = option1 + "chicken.";
+}
+else if (selection == 3){
+option1 = option1 + "pasta.";
+}
+else {
+option1 = option1 + "fish.";
+}
+}
+else {
+option1 = "Sorry you can't make it.";
+}
 }
 ```
 
