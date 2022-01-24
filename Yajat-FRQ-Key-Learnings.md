@@ -3,13 +3,59 @@ Unit 2
 In this FRQ, I learned
 
 Unit 3
+``` java
+public Unit_3_1(boolean rsvp, int selection){
+  this.rsvp = rsvp;
+  this.selection = selection;
+}
+
+public void selection(){
+if (selection == 1){
+  System.out.println("beef");
+  }
+else if (selection == 2){
+  System.out.println("chicken");
+    }
+else if (selection == 3){
+      System.out.println("pasta");
+      }
+else {
+  System.out.println("fish");
+  }
+}
+
+public void message(){
+if (rsvp == true){option1 = "Thanks for attending. You will be served ";if (selection == 1){option1 = option1 + "beef.";}else if (selection == 2){option1 = option1 + "chicken.";}else if (selection == 3){option1 = option1 + "pasta.";}else {option1 = option1 + "fish.";}}else {option1 = "Sorry you can't make it.";}
+}
+```
 
 * In these FRQs, I practiced implementing if/else if/else statements
 * I also practiced concatenating different data types to form a message
 * I also used the this keyword in a constructor to set the instance variables
 
 
+``` java
+public static void drawSquare(int x, int y, int len){
+  if (x + len >10 && y -len < 0) {
+    len = Math.min(10-x, y);
+    }
+  else if (x + len >10){
+    len = 10-x; 
+    }
+    else if (y - len < 0) {
+      len = y;
+      }
 
+
+drawLine(x, y, x+len, y);
+drawLine(x, y, x, y-len);
+drawLine(x, y-len, x+len, y-len);
+drawLine(x+len, y-len, x+len, y);
+int area = len * len;
+System.out.println(String.format("Side length = %d, area = %d", len, area));
+
+} 
+```
 
 * In the second FRQ, I practiced calling a method inside a method to accomplish a particular task
 * I also used some string formatting to print a custom message
