@@ -17,7 +17,8 @@ Unit 3
 
 Unit 4
 
-`public static void longestStreak(String str){
+`
+public static void longestStreak(String str){
 
     String previous = str.substring(0,1);
     String longest = "";
@@ -46,7 +47,8 @@ Unit 4
 
     System.out.println(longest.substring(0,1) + " " + longest.length());
 
-}`
+}
+`
 * In this FRQ, I learned how to use a for loop with specific conditions to write an algorithm 
 * I used different if statements as well as variables to track the longest streak of letters while traversing down the String
 
