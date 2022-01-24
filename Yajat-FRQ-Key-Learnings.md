@@ -1,8 +1,8 @@
-Unit 2
+**Unit 2**
 
 In this FRQ, I learned
 
-Unit 3
+**Unit 3**
 ``` java
 public Unit_3_1(boolean rsvp, int selection){
   this.rsvp = rsvp;
@@ -78,7 +78,7 @@ System.out.println(String.format("Side length = %d, area = %d", len, area));
 * I also used some string formatting to print a custom message
 * I also had compound boolean expressions to deal with the different restrictions (the square had to fit inside the grid)
 
-Unit 4
+**Unit 4**
 
 ``` java
 public static void longestStreak(String str){
@@ -114,6 +114,40 @@ public static void longestStreak(String str){
 ```
 * In this FRQ, I learned how to use a for loop with specific conditions to write an algorithm 
 * I used different if statements as well as variables to track the longest streak of letters while traversing down the String
+
+``` java
+public int getPlayer2Move(int round){
+int result = 0;
+
+if (round%3 == 0){result = 3;}
+if (round%3 != 0 && round%2 == 0) {result = 2;}
+if (round%3 != 0 && round%2 != 0) {result = 1;}
+
+return result;
+
+}
+
+while (round <= maxRounds){
+if(player1coins < 3 || player2coins <3){break;}
+
+
+int player1spent = getPlayer1Move();
+player1coins -= player1spent;
+
+int player2spent = getPlayer2Move(round);
+player2coins -= player2spent;
+
+
+if(player1spent == player2spent){player2coins++;}
+else if (Math.abs(player1spent - player2spent) == 1){player2coins++;}
+else{player1coins = player1coins+2;}
+
+round++;
+}
+```
+* In this FRQ, I learned how to use compound boolean expressions to ensure multiple criteria were met
+* I also practiced writing a while loop that goes until maxrounds are reached or if any player's coins fall below 3
+* I also used conditionals in the loop to update the player's coin values correctly
 
 
 
