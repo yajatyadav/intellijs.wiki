@@ -212,3 +212,105 @@ private int suffix_length;
 * I practiced using a for loop to generate different passwords
 * I also learned how to use the Math.random() function with casting and multiplication to get a custom range of random numbers
 * Finally, I learnt how to use a static variable to count how many times the class was instantiated
+
+**Unit 6**
+``` java
+public static void filter(String[] words){
+    // enhanced for loop through words
+    for(String s: words){
+            if (s.substring(Math.abs(s.length()-3),s.length()).equals("ing")){
+                System.out.println(s);
+            }
+
+        }
+
+  }
+
+```
+* In this FRQ, I learned how to use an enhanced for loop to go through an array
+* I also learned how to use the substring function in a conditional to check for the end of the word
+
+``` java
+//  unit 6, question 2
+public class Payroll {
+    private int[] itemsSold = {48, 50, 37, 62, 38, 70, 55, 37, 64, 60}; // number of items sold by each employee
+    private double[] wages;
+
+    public Payroll(int[] x){
+        itemsSold = x;
+        wages = new double[itemsSold.length];
+
+    }
+
+    public void printwages(){
+        for (int i = 0; i < wages.length ; i++){
+            System.out.println(wages[i]);
+        }
+    }
+
+
+
+
+
+    public double computeBonusThreshold(){
+
+        int temp;
+
+        double average = 0;
+        for (int i : itemsSold){
+            average += i;
+        }
+
+
+// loop through and sort array to find max and min
+        for(int i =0; i< itemsSold.length; i++){
+            for(int x = i+1; x < itemsSold.length; x++){
+                if (itemsSold[x] < itemsSold[i]){
+                    temp = itemsSold[i];
+                    itemsSold[i] = itemsSold[x];
+                    itemsSold[x] = temp;
+
+                }
+            }
+
+        }
+// returning average of items excluding min and max
+        return ((average - itemsSold[0] - itemsSold[itemsSold.length-1]) / ((itemsSold.length)-2));
+
+
+    }
+
+    public void computeWages(double fixedWage, double perItemWage){
+        double threshold = computeBonusThreshold();
+        double bonus_rate = 1.1;
+
+// loop through array, calculating the pay. then multiply by 1.1 (if 10%) if higher than bonus threshold
+        for (int x = 0; x < wages.length; x++){
+            wages[x] = fixedWage + (perItemWage * itemsSold[x]);
+
+            if(itemsSold[x] - threshold > 0){
+                wages[x] = wages[x] * bonus_rate;
+            }
+
+
+        }
+    }
+
+    public static void main(String[] args){
+        int[] array1 = {48, 50, 37, 62, 38, 70, 55, 37, 64, 60};
+        Payroll pay = new Payroll(array1);
+        System.out.println(pay.computeBonusThreshold());
+        pay.computeWages(10.0, 1.5);
+        pay.printwages();
+
+        }
+    }
+
+
+```
+* In this class, I created a constructor to define two arrays
+* I also wrote a method to iterate through an array and print the contents
+* Used an enhanced for loop to find the average items sold
+* I used nested for loops and a temp variable to go through the int array and sort it, allowing me to find the min and max in the array
+* Used a for loop and conditionals to set the values in an array
+* I also used a tester method where I created an instance of the class and tested all of the methods
