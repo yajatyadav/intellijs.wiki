@@ -331,3 +331,57 @@ public class frq5_2 {
 * In this FRQ, I again practiced loops, this time to generate different passwords
 * I also learned how to use the Math.random() function with casting and multiplication to get a custom range of random numbers
 * Finally, I learnt how to use a static variable to count how many times the class was instantiated, and therefore print the count of the passwords generated in main.
+
+**Unit 6**
+``` java
+ public static void main(String[] args) {    
+   String ing[] = {"ten","fading","post","card","thunder","hinge","trailing","batting"};    
+   for (String i: ing){      
+     if (i.endsWith("ing")){
+      System.out.println(i);     
+      }    
+    }  
+  }
+
+```
+* In this FRQ, I learned how to use an enhanced for loop to go through an array
+* I also learned how to use the .endsWith function in a conditional to check for the end of the word
+
+``` java
+//  unit 6, question 2
+// part a
+public double computeBonusThreshold() {
+  int total = itemsSold[0];
+  int min = itemsSold[0];
+  int max = itemsSold[0];
+  for(int i = 1; i < itemsSold.length; i++) {
+    total += itemsSold[i];
+    if(itemsSold[i] < min) {
+      min = itemsSold[i];
+    }
+    if(itemsSold[i] > max) {
+      max = itemsSold[i];
+    }
+  }
+  System.out.println((total - min - max) / (double) (itemsSold.length - 2));
+  return (total - min - max) / (double) (itemsSold.length - 2);
+}
+
+// part b
+public void computeWages(double fixedWage, double perItemWage) {
+  double threshold = computeBonusThreshold();
+  for(int i = 0; i < itemsSold.length; i++) {
+    double baseWage = fixedWage + perItemWage * itemsSold[i];
+    if(itemsSold[i] > threshold) {
+      wages[i] = baseWage * 1.1;
+    }
+    else {
+      wages[i] = baseWage;
+    }
+  }
+}
+```
+* I also wrote a method to iterate through an array and print the contents
+* I also used math operators to return a value from the method computeBonusThreshhold
+* Used a loop to find the average items sold to return that value
+* Used a for loop and conditionals to set the values in an array
