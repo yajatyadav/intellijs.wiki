@@ -149,5 +149,44 @@ round++;
 * I also practiced writing a while loop that goes until maxrounds are reached or if any player's coins fall below 3
 * I also used conditionals in the loop to update the player's coin values correctly
 
+**Unit 5**
+``` java
+public class Invitation{
+  private String hostName;
+  private String address;
+  
+public Invitation(String n, String a){
+    hostName = n;
+    address = a;
+    }
+// part a
+public String getName(){
+  return hostName;
+}
+
+// part b
+public void updateaddress(String s){
+address = s;
+
+}
+
+// part c
+public String invite(String person){
+return "Dear " + person + ", please attend my event at " + address + ". See you then, " + hostName + ".";
+
+}
+
+// part d
+public Invitation(String a){
+  hostName = "Host";
+  address = a;
+}
+
+}
+
+```
+* In this FRQ, I learnt about the anatomy of a class, including instance variables and methods
+* I created overloaded constructors requiring different number of parameters
+* I also practiced writing accessor methods, mutator methods, as well as concatenation
 
 
