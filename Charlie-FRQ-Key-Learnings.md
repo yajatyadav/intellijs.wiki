@@ -52,7 +52,7 @@ public class frq3{
 ```
 
 * In these FRQs, I practiced implementing if/else statements and conditionals.
-* Concatenation was also used with different data types to form a message to send to the user.
+* I also practiced setting the variable option 1 to different strings based on the user's selection
 ``` java
 else if(answer.equals("n")){
       rsvp = false;
@@ -76,120 +76,179 @@ public static void drawSquare(int x, int y, int len) {
     }
 ```
 
-* In the second FRQ, I practiced calling a method inside a method to accomplish a particular task
-* I also used some string formatting to print a custom message
-* I also had compound boolean expressions to deal with the different restrictions (the square had to fit inside the grid)
+* In the second FRQ, I practiced calling a methods inside a method to accomplish a particular task
+* I used concatenation and math operations within the print statement to correctly display side length and area.
+* I also practiced with conditionals to check if the square actually fit into the box
 
 **Unit 4**
 
 ``` java
-public static void longestStreak(String str){
+public class frq4_1{
+  public static String longestStreak(String str){
 
-    String previous = str.substring(0,1);
-    String longest = "";
-    String current = "";
+    char previousChar = ' ';
 
+    String largestStreak = "", currentStreak = "";
 
-    for (int x = 0; x < str.length(); x++){
+    for (int i = 0; i < str.length(); i++){
 
-      if (!str.substring(x,x+1).equals(previous)){
-        current = "";
-      }
+        if (str.charAt(i) != previousChar){
 
-      current += str.substring(x,x+1);
+            currentStreak = "";
 
-        
-      if (current.length() > longest.length() ){
-        longest = current;
         }
 
+        currentStreak += str.charAt(i);
 
-    previous = str.substring(x,x+1);
 
-       
+        if (currentStreak.length() > largestStreak.length()){
 
-    }
+            largestStreak = currentStreak;
 
-    System.out.println(longest.substring(0,1) + " " + longest.length());
+        }
 
+        previousChar = str.charAt(i);
+
+        }
+
+        return (largestStreak.charAt(0)+" "+largestStreak.length());
+    } 
 }
 ```
 * In this FRQ, I learned how to use a for loop with specific conditions to write an algorithm 
-* I used different if statements as well as variables to track the longest streak of letters while traversing down the String
+* I used different if statements and variables to track the longest streak of letters and retain the longest streak while traversing down the String
 
 ``` java
-public int getPlayer2Move(int round){
-int result = 0;
+public class frq4_2 {
+    private int startingCoins; // starting number of coins
 
-if (round%3 == 0){result = 3;}
-if (round%3 != 0 && round%2 == 0) {result = 2;}
-if (round%3 != 0 && round%2 != 0) {result = 1;}
-
-return result;
-
-}
-
-while (round <= maxRounds){
-if(player1coins < 3 || player2coins <3){break;}
+    private int maxRounds; // maximum number of rounds played
 
 
-int player1spent = getPlayer1Move();
-player1coins -= player1spent;
 
-int player2spent = getPlayer2Move(round);
-player2coins -= player2spent;
+    public frq4_2(int s, int r)
+
+    {
+
+        startingCoins = s;
+
+        maxRounds = r;
+
+    }
 
 
-if(player1spent == player2spent){player2coins++;}
-else if (Math.abs(player1spent - player2spent) == 1){player2coins++;}
-else{player1coins = player1coins+2;}
 
-round++;
+    /** Returns the number of coins (1, 2, or 3) that player 1 will spend.
+
+     */
+
+    public int getPlayer1Move(int round){
+        int result = 1;
+
+        if (round % 3 == 0){
+            result = 3;
+        }
+        else if (round % 2 == 0){
+            result = 2;
+        }
+        return result;
+    }
+
+
+
+    /** Returns the number of coins (1, 2, or 3) that player 2 will spend, as described in part (a).
+
+     */
+
+    public int getPlayer2Move(int round){
+        int result = 1;
+
+        if (round % 3 == 0){
+            result = 3;
+        }
+        else if (round % 2 == 0){
+            result = 2;
+        }
+        return result;
+    }
+
+
+
+    /** Plays a simulated game between two players, as described in part (b).
+
+     */
+
+    public void playGame() {
+        int Roundnumber = 1;
+        int r = 1;
+        int p1coins = startingCoins;
+        int p2coins = startingCoins;
+        while (Roundnumber <= maxRounds && p1coins >= 3 && p2coins >= 3){
+            p1coins -= getPlayer1Move(r);
+            p2coins -= getPlayer2Move(r);
+            if(Math.abs(getPlayer1Move(r) - getPlayer2Move(r)) == 1){
+                p2coins += 1;
+            }
+            else if(Math.abs(getPlayer1Move(r) - getPlayer2Move(r)) == 2){
+                p1coins += 2;
+            }
+
+        }
+        if (p1coins > p2coins){
+            System.out.println("player 1 wins");
+        }
+        else if (p1coins < p2coins){
+            System.out.println("player 2 wins");
+        }
+        else{
+            System.out.println("tie game");
+        }
+
+    }
 }
 ```
 * In this FRQ, I learned how to use compound boolean expressions to ensure multiple criteria were met
-* I also practiced writing a while loop that goes until maxrounds are reached or if any player's coins fall below 3
-* I also used conditionals in the loop to update the player's coin values correctly
+* While loops were also used to check that if maxrounds are reached or if any player's coins fall below 3
+* Conditionals in the loop were also used to update the player's coin values correctly
 
 **Unit 5**
 ``` java
-public class Invitation{
-  private String hostName;
-  private String address;
-  
-public Invitation(String n, String a){
-    hostName = n;
-    address = a;
+public class frq5_1 {
+    private String hostName;
+
+    private String address;
+
+
+
+    public frq5_1(String n, String a)
+
+    {
+
+        hostName = n;
+
+        address = a;
+
     }
-// part a
-public String getName(){
-  return hostName;
+
+    public String getHostName(){
+        return hostName;
+    }  //part 1a
+
+    public String updateAddress(String newAddress) {  //part 1b
+        String newaddress = newAddress;
+        return newaddress;
+    }
+    public String whoInvited( String personInvited){
+        String personInvited1 = personInvited;
+        String greeting = "Dear " + personInvited1 + ", please attend my event at " + address + ". See you then, " + hostName;
+        System.out.println(greeting);
+        return greeting;
+    }
 }
-
-// part b
-public void updateaddress(String s){
-address = s;
-
-}
-
-// part c
-public String invite(String person){
-return "Dear " + person + ", please attend my event at " + address + ". See you then, " + hostName + ".";
-
-}
-
-// part d
-public Invitation(String a){
-  hostName = "Host";
-  address = a;
-}
-
-}
-
 ```
-* In this FRQ, I learnt about the anatomy of a class, including instance variables and methods
-* I created overloaded constructors requiring different number of parameters
-* I also practiced writing accessor methods, mutator methods, as well as concatenation
+* In this FRQ, I learnt about the anatomy of a class, including how to use instance variables and methods
+* I created mutator methods to update the address, which would make a new address and return it.
+* I also practiced writing accessor methods and using concatenation
 
 ``` java
 private int suffix_length;
