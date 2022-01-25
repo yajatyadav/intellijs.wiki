@@ -189,4 +189,26 @@ public Invitation(String a){
 * I created overloaded constructors requiring different number of parameters
 * I also practiced writing accessor methods, mutator methods, as well as concatenation
 
+``` java
+private int suffix_length;
+  private String prefix = "A.";
+  private static int counter;
 
+    public String pwGen(){
+      for (int i = 1; i<=suffix_length; i++){
+        prefix += Integer.toString((int) (Math.random()*10));
+      }
+      counter+=1;
+      return prefix;
+
+    }
+
+    public int pwCount(){
+      return counter;
+
+    }
+```
+* In this FRQ, I again practiced using overloaded constructors to generate passwords based on the parameters the user provided
+* I practiced using a for loop to generate different passwords
+* I also learned how to use the Math.random() function with casting and multiplication to get a custom range of random numbers
+* Finally, I learnt how to use a static variable to count how many times the class was instantiated
