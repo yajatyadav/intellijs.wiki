@@ -1,2 +1,2 @@
 # Welcome to the Intellijs wiki!
-![image](https://user-images.githubusercontent.com/72889453/151028092-2df848aa-00b7-4464-86a2-c3869d13ad3e.png)
+![image](https://user-images.githubusercontent.com/72889453/151028199-c3e33b84-7aab-4d6e-ace4-c2ba1949f367.png)
