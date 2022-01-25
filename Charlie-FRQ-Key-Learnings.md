@@ -251,25 +251,83 @@ public class frq5_1 {
 * I also practiced writing accessor methods and using concatenation
 
 ``` java
-private int suffix_length;
-  private String prefix = "A.";
-  private static int counter;
+import java.util.Random;
+
+public class frq5_2 {
+
+
+    private static Random random = new Random();
+
+    private String prefix;
+
+    private static int passwordsGenerated =0;
+
+    private int length;
+
+    public frq5_2(int length,String prefix) {
+
+        this.prefix = prefix;
+
+        this.length = length;
+
+    }
+
+    public frq5_2(int length) {
+
+        this.prefix = "A";
+
+        this.length = length;
+
+    }
 
     public String pwGen(){
-      for (int i = 1; i<=suffix_length; i++){
-        prefix += Integer.toString((int) (Math.random()*10));
-      }
-      counter+=1;
-      return prefix;
+
+        String pwd= this.prefix+".";
+
+        for(int i=1;i<=this.length;i++){
+
+            pwd+=random.nextInt(10);
+
+        }
+
+        passwordsGenerated+=1;
+
+        return pwd;
 
     }
 
     public int pwCount(){
-      return counter;
+      
+        return passwordsGenerated;
 
     }
+
+    public static void main(String[] args) {
+
+        frq5_2 pw1 = new frq5_2(4,"chs");
+        
+        System.out.println(pw1.pwGen());
+
+        System.out.println(pw1.pwCount());
+
+        System.out.println(pw1.pwGen());
+
+        System.out.println(pw1.pwCount());
+
+        frq5_2 pw2 = new frq5_2(6);
+
+        System.out.println(pw2.pwCount());
+
+        System.out.println(pw2.pwGen());
+
+        System.out.println(pw2.pwCount());
+
+        System.out.println(pw1.pwCount());
+
+    }
+
+}
 ```
-* In this FRQ, I again practiced using overloaded constructors to generate passwords based on the parameters the user provided
-* I practiced using a for loop to generate different passwords
+* In this FRQ, I again practiced loops, this time to generate different passwords
 * I also learned how to use the Math.random() function with casting and multiplication to get a custom range of random numbers
-* Finally, I learnt how to use a static variable to count how many times the class was instantiated
+* Finally, I learnt how to use a static variable to count how many times the class was instantiated, and therefore print the count of the passwords generated in main.
