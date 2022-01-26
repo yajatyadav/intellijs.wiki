@@ -480,6 +480,23 @@ public class Puppy {
 ![](https://camo.githubusercontent.com/d669f3b42caaec7914a9ce31b93b3dcb9da4ae899e5acd20b03cba21b6f794a4/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3835393633343532313433343838323037382f3933333539333835373638303038353036322f756e6b6e6f776e2e706e67)
 ![](https://camo.githubusercontent.com/ff12d3bccb30da987adfbfe5c2d416a02e00dd6505bd4865c5822eb51b4eb315/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3835393633343532313433343838323037382f3933333539333934393736313835353439392f756e6b6e6f776e2e706e67)
 ![](https://camo.githubusercontent.com/1ba46edb947573671240e8a7a5f1fd17271332ce07b60fd826bdea3fbe3066cd/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3835393633343532313433343838323037382f3933333539343033393534393332393530382f756e6b6e6f776e2e706e67)
+##  Constructor, describe why there is no return
+decides what values to pass through, what variables to initially create when creating a new object of a class
+No return because it’s purpose is to construct the instance of the object
+Literally any java class we’ve ever written
+Accessor methods, relationship to getter
+Not hard lol
+
+
+``` java
+public class lol {
+		private int number;
+		public int getNumber() {
+			return this.number;
+		}
+}  
+
+```
 
 
 
