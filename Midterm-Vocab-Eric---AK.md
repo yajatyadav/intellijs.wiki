@@ -1,4 +1,4 @@
-### Casting, for truncating or rounding or division
+## Casting, for truncating or rounding or division
 
 Java will always round down, or truncate, automatically, but it will always cast up. 
 
@@ -58,3 +58,127 @@ public class Main {
    }
 }
 ```
+
+## Wrapper Classes
+The purpose of wrapper classes it to be able to use primitive data like ints and doubles as functions for autoboxing. It is useful in arraylists that do not accept primitive data types and only take objects.
+```
+import java.util.ArrayList;
+class Autoboxing
+{
+    public static void main(String[] args)
+    {
+        char ch = 'a';
+  
+        // Autoboxing- primitive to Character object conversion
+        Character a = ch;
+  
+        ArrayList<Integer> arrayList = new ArrayList<Integer>();
+  
+        // Autoboxing because ArrayList stores only objects
+        arrayList.add(25);
+  
+        // printing the values from object
+        System.out.println(arrayList.get(0)); // prints out 25
+    }
+}
+```
+
+## Concatenation, rules on mixed type Concatenation
+Concatenation is the act of joining two strings together. The + operator is used.
+String literals must be enclosed in quotes, variables must not.
+
+Example of mixed string literals and variables from PBL:
+```
+    else {
+    PasswordGenerator pwd = new PasswordGenerator
+    (digit_response);
+    System.out.println("Generated password: " + pwd.pwGen() + ", total passwords generated: " + pwd.pwCount());
+    }
+```
+
+## Math random
+Math random generates a random double. Example below:
+
+```
+class Main {
+    public static void main(String[] args) {
+    double number = Math.random();
+    System.out.println("Random number: " + number);
+    }
+}
+```
+Coin game FRQ Example:
+```
+class Player1 {
+    public int getPlayer1Move() {
+    return (int)(Math.random() * 3) + 1;
+    }
+    if(Math.abs(player1spent - player2spent) == 2) {
+    player1coins = player1coins + 2;
+    }
+    else {
+    player2coins++;
+    }
+}
+```
+
+## Compound Boolean Expressions
+Compound boolean expressions can be combined very well with if statements to check if conditions are true and produce a result. The most common operators are &&, either ||, or not !.
+
+PBL example
+```
+public class Recommendation
+{
+   public static void main(String[] args)
+   {
+     boolean GPAminreq = true;
+     boolean SATminreq = true;
+     if (GPAreq && SATreq)
+     {
+     System.out.println("You should apply.");
+     }
+     if (GPAreq || SATreq)
+     {
+     System.out.println("You can apply, but chances are low");
+     }
+     else
+     {
+     System.out.println("You should not apply.");
+     }
+   }
+}
+```
+## Truth Tables
+Truth Tables use boolean logic to use all the combinations of different scenarios being true to determine an outcome.
+
+FRQ Example
+```
+public int getPlayer2Move(int round)
+
+{
+   int result = 0;
+  
+   //If round is divided by 3
+   if(round%3 == 0) {
+       result= 3;
+   }
+   //if round is not divided by 3 and is divided by 2
+   else if(round%3 != 0 && round%2 == 0) {
+       result = 2;
+   }
+   //if round is not divided by 3 or 2
+   else {
+       result = 1;
+   }
+  
+   return result;
+
+}
+```
+![](https://study.com/cimages/multimages/16/truth-tables.png)
+
+
+
+
+
+
