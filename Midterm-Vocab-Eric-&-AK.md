@@ -497,7 +497,66 @@ public class lol {
 }  
 
 ```
+## Mutator methods, relationship to setter, describe void return type
+Mutator methods reset the value of a private variable and gives other classes the ability to modify the value stored in that variable without having direct access.
+``` java
+public class lol {
+		private int number;
+		public int getNumber(int num ) {
+			this.num = num; 
+		}
+}  
 
+```
+## Static variables, Class variables
+Static variables belong to a class and not an instance. They refer to the common property of objects and it only gets a value once and continues with that value throughout. Static variables are the same thing as class variables!
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.baeldung.com%2Fjava-static&psig=AOvVaw12yxV4kWMI_95mFX8B464t&ust=1643296678374000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMizwajbz_UCFQAAAAAdAAAAABAD 
+## Static methods, Class methods
+This is a method that belongs to a class rather than an instance as well – These are referenced by the class name and can be brought up without creating an object for the class
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.quora.com%2FWhat-is-the-difference-between-the-static-class-method-and-the-instance-method&psig=AOvVaw0jdscqOA4CTkJsgEDz09aZ&ust=1643296764835000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOjF8dHbz_UCFQAAAAAdAAAAABAJ 
+Inheritance, extends
+Abstract class with abstract methods
+Can override them in individual subclasses, do different things
+Extends another class, inherits certain properties from the previous class like variables
+https://camo.githubusercontent.com/7c8d0e9b11bf9fd9d68e1803fe474524670902d7c9c5ca81d29bef9d4bce3d72/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3835393633343532313433343838323037382f3933333539353236323730393032323732302f756e6b6e6f776e2e706e67
+
+Subclass constructor, super Keyword
+Super to reference something in abstract class
+Compiler implicitly adds a no-argument super constructor in a child class’s constructor
+Can be manually changed, ex: super(15), super(“hi”)
+
+Overloading a method, same name different parameters
+Example:
+When we have two different constructors that take different input
+
+Class Sumation with:
+Method addNumbers that takes input int1, int2 and returns usm
+Method addNumbers that takes input int1, int2, int3 and returns sum
+
+Overriding a method, same signature of a method
+Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
+Example:
+Class Rectangle with area method that returns length * width
+Class Square extends Rectangle with area method that returns side ^ 2
+
+Abstract Class, Abstract Method
+Abstract Class: a restricted class that can’t create objects – Uses inheritance instead. 
+Abstract Method: can only be used inside of abstract classes and they don’t have bodies – they are provided by the subclass instead
+The use for abstract classes and methods are for security because they hide some details and only show important detail
+
+
+Object superclass methods: toString(), compare(), clone()
+These things are at the top of the list and are most important. These super class methods are at the top of the chain and control basically everything. 
+
+
+Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+An object is late bound when it is assigned to a variable declared to be of type Object. 
+Objects of this type can hold references to any object, but lack many of the advantages of early-bound objects.
+
+
+Polymorphism: any of overloading, overriding, late binding
+When many classes are related to each other by inheritance. 
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fhowtodoinjava.com%2Fjava%2Foops%2Fwhat-is-polymorphism-in-java%2F&psig=AOvVaw1FF41AG2V7dLOw8D0j-TWG&ust=1643297328101000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCYg9_dz_UCFQAAAAAdAAAAABAD
 
 
 
