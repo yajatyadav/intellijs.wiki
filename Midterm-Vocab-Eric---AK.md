@@ -2,7 +2,7 @@
 
 Java will always round down, or truncate, automatically, but it will always cast up. 
 
-```
+``` java
 public class Main {
   public static void main(String[] args) {
     int a = 20;
@@ -16,7 +16,7 @@ public class Main {
 }
 ```
 If we want to cast down, we must use the () operator. Casting down results in data loss due to rounding down. Below is a code segment that can truncate to whole numbers through the (int) operator.
-```
+``` java
 public class Main  {  
   public static void main(String args[])  {  
     double d = 20.22;  
@@ -28,7 +28,7 @@ public class Main  {
 ```
 For applying it to division, all decimals will be rounded down or truncated, so 0.999 will rounded to 0. However, because Java always casts up, if we use at least one double (using 1.0, 2.0, instead of 1, 2) then Java will cast all values to doubles.
 
-```
+``` java
 public class Main {
   public static void main(String[] args) {
     double a = 3/4;     // 
@@ -46,7 +46,7 @@ public class Main {
 
 For rounding up, the Math.ceil() function can be called to round up on any number.
 
-```
+``` java
 public class Main {
   public static void main(String[] args) {
     int a = 142;
@@ -61,7 +61,7 @@ public class Main {
 
 ## Wrapper Classes
 The purpose of wrapper classes it to be able to use primitive data like ints and doubles as functions for autoboxing. It is useful in arraylists that do not accept primitive data types and only take objects.
-```
+``` java
 import java.util.ArrayList;
 class Autoboxing
 {
@@ -83,12 +83,22 @@ class Autoboxing
 }
 ```
 
+FRQ example:
+``` java
+int coins = Integer.parseInt(scan.nextLine()):
+System.out.println("Input a max number of rounds");
+int rounds = Integer.parseInt(scan.nextLine()):
+CoinGame game = new CoinGame(coins, rounds);
+game.playGame();
+```
+
+
 ## Concatenation, rules on mixed type Concatenation
 Concatenation is the act of joining two strings together. The + operator is used.
 String literals must be enclosed in quotes, variables must not.
 
 Example of mixed string literals and variables from PBL:
-```
+``` java
     else {
     PasswordGenerator pwd = new PasswordGenerator
     (digit_response);
@@ -99,7 +109,7 @@ Example of mixed string literals and variables from PBL:
 ## Math random
 Math random generates a random double. Example below:
 
-```
+``` java
 class Main {
     public static void main(String[] args) {
     double number = Math.random();
@@ -108,7 +118,7 @@ class Main {
 }
 ```
 Coin game FRQ Example:
-```
+``` java
 class Player1 {
     public int getPlayer1Move() {
     return (int)(Math.random() * 3) + 1;
@@ -126,7 +136,7 @@ class Player1 {
 Compound boolean expressions can be combined very well with if statements to check if conditions are true and produce a result. The most common operators are &&, either ||, or not !.
 
 PBL example
-```
+``` java
 public class Recommendation
 {
    public static void main(String[] args)
@@ -137,7 +147,7 @@ public class Recommendation
      {
      System.out.println("You should apply.");
      }
-     if (GPAreq || SATreq)
+     else if (GPAreq || SATreq)
      {
      System.out.println("You can apply, but chances are low");
      }
@@ -154,7 +164,7 @@ Truth Tables use boolean logic to use all the combinations of different scenario
 ![](https://study.com/cimages/multimages/16/truth-tables.png)
 
 FRQ Example
-```
+``` java
 public int getPlayer2Move(int round)
 
 {
@@ -178,7 +188,157 @@ public int getPlayer2Move(int round)
 }
 ```
 
-## De Morgan's Law
+## De Morgan's Laws
+De Morgan's Laws are a set of boolean logic that are used to handle complex conditionals like conditions with %%, ||. Ultimately, it simplifies code and makes it more readable.
+
+The two most significant are that:
+1. the negation of a disjunction is the conjunction of the negations --> not (A or B) = (not A) and (not B)
+2. the negation of a conjunction is the disjunction of the negations --> not (A and B) = (not A) or (not B),
+
+PBL example expressed with And's (!a && !b && !c). This requires that at least **either** a username, user id, or user email must be provided.
+``` java
+boolean userName = true;
+boolean userId = flase;
+boolean userEmail = true;
+if(!userName && !userId && !userEmail)) {
+  throw new Error('At least one user identifier must be passed');
+}
+```
+But we can also write it with Or's !(a || b || c). This fulfills the same purpose that at least **either** a username, user id, or user email must be provided.
+
+``` java
+boolean userName = true;
+boolean userId = false;
+boolean userAlias = true;
+if(!(userName || userId || userAlias)) {
+  throw new Error('At least one user identifier must be passed');
+}
+```
+However, if we want to require **all** of them, we can express it the following ways using De Morgan's laws, using both And's and Or's.
+
+Using And's
+``` java
+boolean requirementA = true;
+boolean requirementB = false;
+boolean requirementC = true;
+if(!(requirementA && requirementB && requirementC)) {
+  throw new Error('All of the requirements must be met');
+}
+```
+Using Or's
+``` java
+boolean requirementA = true;
+boolean requirementB = false;
+boolean requirementC = true;
+if(!requirementA || !requirementB || !requirementC) {
+  throw new Error('All of the requirements must be met');
+}
+```
+
+## Comparing Numbers, Strings, and Objects
+Comparison operators can be used easily for numbers: ==, !=, >, <, >=, <= can all be used with if statements.
+
+Comparing Numbers FRQ example:
+``` java
+if(player1coins = player2coins) {
+    System.out.println("tie game");
+    }
+else if(player1coins > player2coins) {
+    System.out.println("player 1 wins")
+    }
+else if(player1coins < player2coins) {
+    System.out.println("player 2 wins")
+    }
+```
+Comparing Strings:
+
+Example:
+``` java
+class stringcomaprison{  
+ public static void main(String args[]){  
+   String s1="Eric";  
+   String s2="Eric";  
+   String s3=new String("AK");  
+   System.out.println(s1==s2);// true 
+   System.out.println(s1==s3);// false 
+ }  
+}
+```
+
+FRQ excerpt example:
+``` java
+for (int x = 0; x < str.length(): x++) {
+    if (!str.substring(x,x+1).equals(previous(){
+    current = "";
+}
+```
+
+Comparing Objects: 
+
+FRQ example:
+
+``` java
+public class Unit6EW {
+    public static void main(String[] args) {
+    //initialize array
+    String words[] = {"ten", "fading", "post", "card", "thunder", "hinge", "trailing", "batting"};
+    //enhanced for loop to loop through the array
+    for (String word : words) {
+    //lastIndexOf() method returns the position of the last found occurrence of the substring specified in a string
+    if (word.lastIndexOf("ing") == word.length() - 3) {
+    System.out.println(word);
+        }
+    	}
+   }
+}
+```
+
+For loops and enhanced for loops
+
+For loops follow the syntax:
+
+``` java
+for (statement 1; statement 2; statement 3) {
+//do this
+}
+```
+
+FRQ example:
+
+``` java
+for (int i = 1; i < itemsSold.length ; i++) {
+sumOfItemsSold += itemsSold[i];
+  
+if(itemsSold[i] > highest)
+highest = itemsSold[i];
+  
+if(itemsSold[i] < lowest )
+lowest = itemsSold[i];
+}
+```
+Enhanced for loops can iterate only in increment order
+
+FRQ example:
+``` java
+public class Unit6EW {
+    public static void main(String[] args) {
+    //initialize array
+    String words[] = {"ten", "fading", "post", "card", "thunder", "hinge", "trailing", "batting"};
+    //enhanced for loop to loop through the array
+    for (String word : words) {
+    //lastIndexOf() method returns the position of the last found occurrence of the substring specified in a string
+    if (word.lastIndexOf("ing") == word.length() - 3) {
+    System.out.println(word);
+        }
+    	}
+   }
+}
+```
+
+
+
+
+
 
 
 
