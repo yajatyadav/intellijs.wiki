@@ -419,7 +419,60 @@ do {
 } while (round <= maxRounds);
 ```
 
+## Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 
+Big O notation is used as the universal notation of analyzing the performance and efficiency of code.
+
+Loops : O(n) - time dependent on number of iterations (times a constant)
+Nested loops: O(n2) - time dependent on number of iterations ^ 2 (times a constant)
+Hash maps: O(1)- the hash function is constant, so finding the location of where a certain item and looking up the value is will be O(1)
+Binary searches: O(log n) - As the number of items in an array doubles, one extra split is added. Since scaling by powers of 2 (exponential) causes a linear increase, the complexity is log n
+
+## Creating a Class:
+
+- Every class includes constructors, methods, and data fields.
+- An object that belongs to a class is called an instance of that class. Creating it is called instantiation.
+
+- Constructors describes how to create an object of a class and initialize the object's instance variables.
+- It must match the name of its class.
+
+- A method is a function that is defined within a class.
+
+Example:
+
+```java
+public class Puppy {
+   int puppyAge;
+
+   public Puppy(String name) {
+      // This constructor has one parameter, name.
+      System.out.println("Name chosen is :" + name );
+   }
+
+   public void setAge( int age ) {
+      puppyAge = age;
+   }
+
+   public int getAge( ) {
+      System.out.println("Puppy's age is :" + puppyAge );
+      return puppyAge;
+   }
+
+   public static void main(String []args) {
+      /* Object creation */
+      Puppy myPuppy = new Puppy( "tommy" );
+
+      /* Call class method to set puppy's age */
+      myPuppy.setAge( 2 );
+
+      /* Call another class method to get puppy's age */
+      myPuppy.getAge( );
+
+      /* You can access instance variable as follows as well */
+      System.out.println("Variable Value :" + myPuppy.puppyAge );
+   }
+}
+```
 
 
 
