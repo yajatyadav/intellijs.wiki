@@ -151,6 +151,8 @@ public class Recommendation
 ## Truth Tables
 Truth Tables use boolean logic to use all the combinations of different scenarios being true to determine an outcome.
 
+![](https://study.com/cimages/multimages/16/truth-tables.png)
+
 FRQ Example
 ```
 public int getPlayer2Move(int round)
@@ -175,7 +177,9 @@ public int getPlayer2Move(int round)
 
 }
 ```
-![](https://study.com/cimages/multimages/16/truth-tables.png)
+
+## De Morgan's Law
+
 
 
 
