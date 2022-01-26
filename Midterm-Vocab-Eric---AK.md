@@ -293,7 +293,7 @@ public class Unit6EW {
 }
 ```
 
-For loops and enhanced for loops
+## For loops and enhanced for loops + nested loops
 
 For loops follow the syntax:
 
@@ -302,6 +302,7 @@ for (statement 1; statement 2; statement 3) {
 //do this
 }
 ```
+Self explanatorily, it iterates a block of code for a certain amount of times.
 
 FRQ example:
 
@@ -334,10 +335,89 @@ public class Unit6EW {
    }
 }
 ```
+Nested loops are just loops in another for or while loop.
 
+Example:
+``` java
+class Main {
+  public static void main(String[] args) {
 
+    int weeks = 3;
+    int days = 7;
 
+    // outer loop prints weeks
+    for (int i = 1; i <= weeks; ++i) {
+      System.out.println("Week: " + i);
 
+      // inner loop prints days
+      for (int j = 1; j <= days; ++j) {
+        System.out.println("  Day: " + j);
+      }
+    }
+  }
+}
+```
+
+## While loops and do while loops
+
+While loops are used to iterate a part of the program repeatedly until a boolean condition is met.
+
+Syntax:
+
+``` java
+while (condition) {
+  // code block to be executed
+}
+```
+
+FRQ example:
+
+``` java
+while (round <= maxRounds) {
+    if(player1coins < 3 || player 2 coins < 3) {
+         break;
+    }
+
+    int player1spent = getPlayer1Move();
+    player1coins -= player1spent
+
+    int player2spent = getPlayer2Move(round);
+    player2coins -= player2spent;
+
+    if(Math.abs(player1spent - player2spent) ==2) {
+        player1coins = player1coins + 2;
+    }
+    else {
+        player2coins++
+    }
+    round++
+}
+```
+
+Do while loops are essentially have the same purpose. The main difference is that while loop check condition before iteration of the loop. On the other hand, the do-while loop verifies the condition after the execution of the statements inside the loop.
+
+FRQ example
+``` java
+do {
+    if(player1coins < 3 || player 2 coins < 3) {
+         break;
+    }
+
+    int player1spent = getPlayer1Move();
+    player1coins -= player1spent
+
+    int player2spent = getPlayer2Move(round);
+    player2coins -= player2spent;
+
+    if(Math.abs(player1spent - player2spent) ==2) {
+        player1coins = player1coins + 2;
+    }
+    else {
+        player2coins++
+    }
+    round++
+} while (round <= maxRounds);
+```
 
 
 
