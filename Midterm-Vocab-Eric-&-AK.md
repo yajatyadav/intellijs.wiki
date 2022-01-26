@@ -520,12 +520,12 @@ Can override them in individual subclasses, do different things
 Extends another class, inherits certain properties from the previous class like variables
 https://camo.githubusercontent.com/7c8d0e9b11bf9fd9d68e1803fe474524670902d7c9c5ca81d29bef9d4bce3d72/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3835393633343532313433343838323037382f3933333539353236323730393032323732302f756e6b6e6f776e2e706e67
 
-Subclass constructor, super Keyword
+## Subclass constructor, super Keyword
 Super to reference something in abstract class
 Compiler implicitly adds a no-argument super constructor in a child class’s constructor
 Can be manually changed, ex: super(15), super(“hi”)
 
-Overloading a method, same name different parameters
+## Overloading a method, same name different parameters
 Example:
 When we have two different constructors that take different input
 
@@ -533,20 +533,27 @@ Class Sumation with:
 Method addNumbers that takes input int1, int2 and returns usm
 Method addNumbers that takes input int1, int2, int3 and returns sum
 
-Overriding a method, same signature of a method
+## Overriding a method, same signature of a method
 Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
 Example:
 Class Rectangle with area method that returns length * width
 Class Square extends Rectangle with area method that returns side ^ 2
 
-Abstract Class, Abstract Method
+## Abstract Class, Abstract Method
 Abstract Class: a restricted class that can’t create objects – Uses inheritance instead. 
 Abstract Method: can only be used inside of abstract classes and they don’t have bodies – they are provided by the subclass instead
 The use for abstract classes and methods are for security because they hide some details and only show important detail
 
 
-Object superclass methods: toString(), compare(), clone()
+## Object superclass methods: toString(), compare(), clone()
 These things are at the top of the list and are most important. These super class methods are at the top of the chain and control basically everything. 
+```
+ }
+    @Override
+    public String toString() {
+        return String.format(String.valueOf(rsvp1), rsvp2, selection1, selection2);
+    }
+```
 
 
 Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
