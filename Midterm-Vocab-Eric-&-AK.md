@@ -510,7 +510,24 @@ public class lol {
 ```
 ## Static variables, Class variables
 Static variables belong to a class and not an instance.Static variables are the same thing as class variables! SV and they are declared outside a method, with the help of the keyword 'static'. Static variable is the one that is common to all the instances of the class
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.baeldung.com%2Fjava-static&psig=AOvVaw12yxV4kWMI_95mFX8B464t&ust=1643296678374000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMizwajbz_UCFQAAAAAdAAAAABAD 
+```
+import java.util.ArrayList;
+import java.util.Random;
+
+public class Password extends Generics {
+
+    public enum KeyType {title, password}
+    public static Password.KeyType key = Password.KeyType.title;
+    private static final int number = 10;
+    private final String password;
+
+    public Password(String l)
+    {
+        this.setType("Password");
+        this.password = l;
+    }
+```
+
 ## Static methods, Class methods
 This is a method that belongs to a class rather than an instance as well – These are referenced by the class name and can be brought up without creating an object for the class
 https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.quora.com%2FWhat-is-the-difference-between-the-static-class-method-and-the-instance-method&psig=AOvVaw0jdscqOA4CTkJsgEDz09aZ&ust=1643296764835000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOjF8dHbz_UCFQAAAAAdAAAAABAJ 
