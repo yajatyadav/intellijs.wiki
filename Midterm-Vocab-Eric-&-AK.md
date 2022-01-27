@@ -509,7 +509,7 @@ public class lol {
 
 ```
 ## Static variables, Class variables
-Static variables belong to a class and not an instance. They refer to the common property of objects and it only gets a value once and continues with that value throughout. Static variables are the same thing as class variables!
+Static variables belong to a class and not an instance.Static variables are the same thing as class variables! SV and they are declared outside a method, with the help of the keyword 'static'. Static variable is the one that is common to all the instances of the class
 https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.baeldung.com%2Fjava-static&psig=AOvVaw12yxV4kWMI_95mFX8B464t&ust=1643296678374000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMizwajbz_UCFQAAAAAdAAAAABAD 
 ## Static methods, Class methods
 This is a method that belongs to a class rather than an instance as well – These are referenced by the class name and can be brought up without creating an object for the class
