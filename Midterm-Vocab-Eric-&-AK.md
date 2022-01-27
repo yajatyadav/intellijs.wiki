@@ -529,10 +529,52 @@ public class Password extends Generics {
 ```
 
 ## Static methods, Class methods
-This is a method that belongs to a class rather than an instance as well – These are referenced by the class name and can be brought up without creating an object for the class
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.quora.com%2FWhat-is-the-difference-between-the-static-class-method-and-the-instance-method&psig=AOvVaw0jdscqOA4CTkJsgEDz09aZ&ust=1643296764835000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOjF8dHbz_UCFQAAAAAdAAAAABAJ 
-Inheritance, extends
-Abstract class with abstract methods
+This is a method that can be called w/o creating an object of the class. They are referenced by the class name itself or reference to the Object of that class. 
+mport java.io.*;
+```
+class Geek {
+
+	public static String geekName = "";
+
+	public static void geek(String name)
+	{
+		geekName = name;
+	}
+}
+
+class GFG {
+	public static void main(String[] args)
+	{
+
+		// Accessing the static method geek()
+		// and field by class name itself.
+		Geek.geek("vaibhav");
+		System.out.println(Geek.geekName);
+
+		// Accessing the static method geek()
+		// by using Object's reference.
+		Geek obj = new Geek();
+		obj.geek("mohit");
+		System.out.println(obj.geekName);
+	}
+}
+```
+ 
+## This key word 
+In constructor, input of the constructor is same as instance variables and need to use this keyword
+```
+this.variable = variable
+```
+## Main method tester method 
+Tests are methods of the test class where each test tests an individual unit
+```
+ public void setRsvp1(boolean newRsvp1) { this.rsvp1 = newRsvp1; }
+    public void setRsvp2(boolean newRsvp2) {
+        this.rsvp2 = newRsvp2;
+    }
+```
+## Inheritance and extends 
+
 Can override them in individual subclasses, do different things
 Extends another class, inherits certain properties from the previous class like variables
 https://camo.githubusercontent.com/7c8d0e9b11bf9fd9d68e1803fe474524670902d7c9c5ca81d29bef9d4bce3d72/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3835393633343532313433343838323037382f3933333539353236323730393032323732302f756e6b6e6f776e2e706e67
