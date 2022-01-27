@@ -20,3 +20,23 @@ This FRQ involved creating a Light Sequence object and then performing various c
     sequence = seq;
   }
 ```
+
+Though not the main focus, I also got practice with creating classes like with the constructor below, taking in a user input from earlier.
+
+```java
+      Scanner sc8 = new Scanner(System.in);
+      System.out.println("Enter a light sequence (0s/1s)");
+      String user_sequence = sc8.nextLine();
+      LightSequence ls = new LightSequence(user_sequence);
+
+  public LightSequence(String seq){ 
+    sequence = seq;
+  }
+```
+
+Finally, I was able to execute code with a menu to take in user input -
+
+![](https://cdn.discordapp.com/attachments/933718247239483392/936287258884046888/unknown.png)
+
+
+**Unit 3**
