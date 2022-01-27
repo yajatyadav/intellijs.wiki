@@ -509,7 +509,7 @@ public class lol {
 
 ```
 ## Static variables, Class variables
-Static variables belong to a class and not an instance.Static variables are the same thing as class variables! SV and they are declared outside a method, with the help of the keyword 'static'. 
+Static variables are the same thing as class variables! Static variable is the one that is common to all the instances of the class. A single copy of the variable is shared among all objects. 
 ```
 import java.util.ArrayList;
 import java.util.Random;
