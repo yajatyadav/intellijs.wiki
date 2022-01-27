@@ -621,6 +621,7 @@ default:
 
 ## Overloading a method, same name different parameters
 Overloading happens when you have two methods with the same name but different signatures (or arguments).
+
 ```
 public class Area {
     public double area(double s) {
@@ -648,6 +649,7 @@ The use for abstract classes and methods are for security because they hide some
 
 ## Object superclass methods: toString(), compare(), clone()
 These things are at the top of the list and are most important. These super class methods are at the top of the chain and control basically everything. 
+
 ```
  }
     @Override
