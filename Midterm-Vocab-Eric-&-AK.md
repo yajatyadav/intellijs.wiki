@@ -574,24 +574,66 @@ Tests are methods of the test class where each test tests an individual unit
     }
 ```
 ## Inheritance and extends 
-
-Can override them in individual subclasses, do different things
-Extends another class, inherits certain properties from the previous class like variables
-https://camo.githubusercontent.com/7c8d0e9b11bf9fd9d68e1803fe474524670902d7c9c5ca81d29bef9d4bce3d72/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3835393633343532313433343838323037382f3933333539353236323730393032323732302f756e6b6e6f776e2e706e67
-
+Extends: In Java, the extends keyword is used to indicate that the class which is being defined is derived from the base class using inheritance. So basically, extends keyword is used to extend the functionality of the parent class to the subclass.
+```
+class One {
+    public void methodOne()
+    {
+  
+        // Some Functionality
+    }
+}
+  
+class Two extends One {
+  
+    public static void main(String args[])
+    {
+        Two t = new Two();
+  
+        // Calls the method one
+        // of the above class
+        t.methodOne();
+    }
+}
+```
 ## Subclass constructor, super Keyword
-Super to reference something in abstract class
-Compiler implicitly adds a no-argument super constructor in a child class’s constructor
-Can be manually changed, ex: super(15), super(“hi”)
+Super to reference something in abstract class. The superclass constructor can be called from the first line of a subclass constructor by using the keyword super and passing appropriate parameters to set the private instance variables of the superclass.
+```
+public class Employee extends Person
+{
+    public Employee()
+    {
+        super(); // calls the Person() constructor
+    }
+    public Employee(String theName)
+    {
+        super(theName); // calls Person(theName) constructor
+    }
+}
+```
+default:
+                output += super.getType() + ": " + this.password;
+        }
+        return output;
+    }
+```
+
 
 ## Overloading a method, same name different parameters
-Example:
-When we have two different constructors that take different input
+Overloading happens when you have two methods with the same name but different signatures (or arguments).
+```
+public class Area {
+    public double area(double s) {
+        double area = s * s;
+        return area;
+    }
 
-Class Sumation with:
-Method addNumbers that takes input int1, int2 and returns usm
-Method addNumbers that takes input int1, int2, int3 and returns sum
-
+    public double area(double l, double b) {
+        double area = l * b;
+        return area;
+   }
+}
+```
 ## Overriding a method, same signature of a method
 Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
 Example:
@@ -615,15 +657,16 @@ These things are at the top of the list and are most important. These super clas
 ```
 
 
-Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+## Late binding of object, referencing superclass object, 
+ie Animal a = new Chicken(); Animal b = new Goat();
 An object is late bound when it is assigned to a variable declared to be of type Object. 
 Objects of this type can hold references to any object, but lack many of the advantages of early-bound objects.
 
 
-Polymorphism: any of overloading, overriding, late binding
-When many classes are related to each other by inheritance. 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fhowtodoinjava.com%2Fjava%2Foops%2Fwhat-is-polymorphism-in-java%2F&psig=AOvVaw1FF41AG2V7dLOw8D0j-TWG&ust=1643297328101000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCYg9_dz_UCFQAAAAAdAAAAABAD
+## Polymorphism
+a person at the same time can have different characteristics. Like a man at the same time is a father, a husband, an employee. So the same person posses different behavior in different situations. This is called polymorphism.ike we specified in the previous chapter; Inheritance lets us inherit attributes and methods from another class. Polymorphism uses those methods to perform different tasks. This allows us to perform a single action in different ways.
+https://www.youtube.com/watch?v=Ft88V_rDO4I 
 
 
-ALL my vocab with examples here: https://docs.google.com/presentation/d/1BdQcfpX9Kg8_LFwbUwwhnUtOhhOERi8c1LvcPwXzXAQ/edit?usp=sharing
+
 
