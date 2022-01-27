@@ -229,4 +229,154 @@ Finally, a win condition would be evaluated and we would return the winner of th
 
 ## **Unit 5**
 
-asdf
+This FRQ was fairly simple, taking in user input for a host name and address, for which I set up a basic class
+
+```java
+  private String hostName;
+  private String address;
+  
+  public Invitation(String n, String a){
+    hostName = n;
+    address = a;
+  }
+
+  public String getName(){
+    return hostName;
+  }
+
+  public void updateAddress(String s){
+    address = s;
+  }
+```
+
+including an overload constructor for a different set of arguments
+
+```java
+  public Invitation(String a){
+    hostName = "Host";
+    address = a;
+  }
+```
+
+and then returned a string based on the information given
+
+```java
+  public String invite(String person){
+    return "Dear " + person + ", please attend my event at " + address + ". See you then, " + hostName + ".";
+  }
+```
+
+The second question was more complicated, asking us to create a password generator, randomly creating a password for someone to use.
+
+I started by taking in various user inputs such as the length and an (optional) custom prefix
+
+```java
+      Scanner sc5 = new Scanner(System.in);
+      System.out.println("Enter number of digits");
+      int digit_response = Integer.parseInt(sc5.nextLine());
+      System.out.println("Custom prefix? y/n");
+      String prefix_response = sc5.nextLine();
+      if(prefix_response.equals("y")){
+        System.out.println("Enter custom prefix:");
+        String user_prefix = sc5.nextLine();
+```
+
+and then creating a class with that information
+
+```java
+public static class passwordGenerator{
+
+  private int suffix_length;
+  private String prefix = "A.";
+  private static int counter;
+
+  public passwordGenerator(int s, String p){
+    prefix = p + ".";
+    suffix_length = s;
+  }
+
+  public passwordGenerator(int s){
+    suffix_length = s;
+  }
+```
+
+For the creation of the password, I randomly chose a digit with Math.random for each digit that the user wanted past their prefix
+
+```java
+  public String pwGen(){
+    for (int i = 1; i<=suffix_length; i++){
+      prefix += Integer.toString((int) (Math.random()*10));
+    }
+    counter+=1;
+    return prefix;
+  }
+```
+
+and then finally returned the password concatenated into a string
+
+```java
+ System.out.println("Generated password: " + pwd.pwGen() + " , total passwords generated: " + pwd.pwCount());
+```
+
+## **Unit 6**
+
+The first question in unit 6 was about searching a list of words for a certain substring and then counting the amount that included it.
+
+For this, I used a for loop to go through the list
+
+```java
+    for(String s: words){
+      if (s.substring(Math.abs(s.length()-3),s.length()).equals("ing")){
+        System.out.println(s);
+```
+
+and then checked the last 3 characters in each entry by substring, seeing if they were "ing" using .equals
+
+The second question was focused on evaluating employee wages based on the amount of items they sold.
+
+I started by taking in user input for the base wage and wage per item 
+
+```java
+      System.out.println("Enter base wage");
+      double fixed_wage  = Integer.parseInt(sc3.nextLine());
+
+      System.out.println("Enter wage per item");
+      double per_item = Integer.parseInt(sc3.nextLine());
+```
+
+and then computed the threshold for a bonus 10% 
+
+```java
+for(int i = 0; i< itemsSold.length; i++){
+            for(int x = i + 1; x < itemsSold.length; x++){
+                if (itemsSold[x] < itemsSold[i]){
+                    temp = itemsSold[i];
+                    itemsSold[i] = itemsSold[x];
+                    itemsSold[x] = temp;
+                }
+            }
+        }
+
+        return ((int)(totalSales - itemsSold[0] - itemsSold[itemsSold.length-1]) / ((itemsSold.length)-2)) + 0.5;
+```
+
+Knowing that, I was able to find the final wage for every employee - 
+
+```java
+        double threshold = computeBonusThreshold();
+        double bonus = 1.1;
+
+        for (int n = 0; n < wages.length; n++){
+            wages[n] = fixedWage + (perItem * itemsSold[n]);
+            wages[n] = (int)wages[n];
+            if(itemsSold[n] - threshold > 0){
+                wages[n] = wages[n] * bonus;
+```
+
+and then return it to the user
+
+```java
+      pr.computeWages(fixed_wage, per_item);
+      System.out.println("Employee wages:");
+      pr.printwages();
+```
