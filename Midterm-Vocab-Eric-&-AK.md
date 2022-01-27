@@ -498,7 +498,7 @@ public class lol {
 
 ```
 ## Mutator methods, relationship to setter, describe void return type
-Mutator methods reset the value of a private variable and gives other classes the ability to modify the value stored in that variable without having direct access.
+Mutator methods reset the value of a private variable and gives other classes the ability to modify the value stored in that variable without having direct access. Setters update the value of a variable.
 ``` java
 public class lol {
 		private int number;
