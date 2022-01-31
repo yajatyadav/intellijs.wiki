@@ -107,7 +107,7 @@ Example of mixed string literals and variables from PBL:
 ```
 
 ## Math random
-Math random generates a random double. Example below:
+Math random generates a random double between 0 and 1. Example below:
 
 ``` java
 class Main {
