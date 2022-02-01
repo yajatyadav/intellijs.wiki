@@ -367,3 +367,5 @@ public class Payroll {
 * I used nested for loops and a temp variable to go through the int array and sort it, allowing me to find the min and max in the array
 * Used a for loop and conditionals to set the values in an array
 * I also used a tester method where I created an instance of the class and tested all of the methods
+
+**Unit 7**
