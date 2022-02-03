@@ -556,8 +556,7 @@ class Student {
 
 ```
 ## Static variables, Class variables
-Static variables are the same thing as class variables! Static variable is the one that is common to all the instances of the class. A single copy of the variable is shared among all objects. 
-```
+Static variables are the same thing as class variables! static variables belong to the class and all the objects of the class share a single static variable. only a single copy of static variable is created and shared among all the instances of the class.
 import java.util.ArrayList;
 import java.util.Random;
 
@@ -609,7 +608,8 @@ class GFG {
 ```
  
 ## This key word 
-In constructor, input of the constructor is same as instance variables and need to use this keyword
+The key work "this" refers to the object the called the current method or constructor. other dog breed is the parameter here. this.breed is is referred to the object same bread 
+https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
 ```
 this.variable = variable
 ```
@@ -645,7 +645,9 @@ class Two extends One {
 }
 ```
 ## Subclass constructor, super Keyword
-Super to reference something in abstract class. The superclass constructor can be called from the first line of a subclass constructor by using the keyword super and passing appropriate parameters to set the private instance variables of the superclass.
+A subclass inherits all the members (fields, methods, and nested classes) from its superclass. Constructors are not members, so they are not inherited by subclasses. The super keyword in Java is a reference variable which is used to refer immediate parent class object. 
+https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
+
 ```
 public class Employee extends Person
 {
