@@ -530,13 +530,28 @@ class Student {
 ```
 
 ## Mutator methods, relationship to setter, describe void return type
-Mutator methods reset the value of a private variable and gives other classes the ability to modify the value stored in that variable without having direct access. Setters update the value of a variable.
+If there is a need for a different class to modify the instance variables, we need mutator methods
+Can change instance variables to the value of the parameters 
 ``` java
-public class lol {
-		private int number;
-		public int getNumber(int num ) {
-			this.num = num; 
-		}
+class Student {
+
+   //Instance variable name
+   private String name;
+
+   /** setName sets name to newName
+    *  @param newName                */
+   public void setName(String newName)
+   {
+      name = newName; // change name to the value of the parameter 
+   }
+
+   public static void main(String[] args)
+   {
+      // To call a set method, use objectName.setVar(newValue)
+      Student s = new Student();
+      s.setName("John");
+   }
+ 
 }  
 
 ```
@@ -561,7 +576,8 @@ public class Password extends Generics {
 ```
 
 ## Static methods, Class methods
-This is a method that can be called w/o creating an object of the class. They are referenced by the class name itself or reference to the Object of that class. 
+Static methods cant change the value of static variables. 
+https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
 mport java.io.*;
 ```
 class Geek {
