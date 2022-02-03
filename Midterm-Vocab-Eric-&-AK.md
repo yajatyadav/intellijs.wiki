@@ -483,10 +483,6 @@ public class Puppy {
 ##  Constructor, describe why there is no return
 The purpose of a Java constructor is to initializes the newly created object before it is used.
 No return because it’s purpose is to construct the instance of the object
-Literally any java class we’ve ever written
-Accessor methods, relationship to getter
-Not hard lol
-
 
 ``` java
 public class CoingameAP {
@@ -502,6 +498,37 @@ public class CoingameAP {
 }  
 
 ```
+## Accessor methods and relation to getters
+Allows safe access to instance variables 
+Method name: get(name of the variable) 
+``` java
+public int getPlayer1Move()
+    {
+        Random rand = new Random();
+        int result = rand.nextInt(3) + 1;
+        System.out.println("Player 1 spends:" + result);
+        return result;
+    }
+
+}  
+
+```
+another ex 
+``` java
+class Student {
+
+  //Instance variable name
+  private String name;
+
+  /** getName() example
+   *  @return name */
+  public String getName()
+  {
+     return name;
+  }
+
+```
+
 ## Mutator methods, relationship to setter, describe void return type
 Mutator methods reset the value of a private variable and gives other classes the ability to modify the value stored in that variable without having direct access. Setters update the value of a variable.
 ``` java
