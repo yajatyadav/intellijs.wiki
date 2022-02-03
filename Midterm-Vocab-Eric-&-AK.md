@@ -690,9 +690,7 @@ have 2 double areas
 ## Overriding a method, same signature of a method
 Overriding is a feature that happens when a public method in a sub class has the same method signature as the super class. The perform in the superclass will be overridden in this case. 
 https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
-Example:
-Class Rectangle with area method that returns length * width
-Class Square extends Rectangle with area method that returns side ^ 2
+
 
 ## Abstract Class, Abstract Method
 Abstract Class: a restricted class that can’t create objects – Uses inheritance instead. 
@@ -710,7 +708,7 @@ The use for abstract classes and methods are for security because they hide some
 
 
 ## Object superclass methods: toString(), compare(), clone()
-These things are at the top of the list and are most important. These super class methods are at the top of the chain and control basically everything. 
+A toString() is an in-built method in Java that returns the value given to it in string format. Hence, any object that this method is applied on, will then be returned as a string object.
 
 ``` java 
  }
@@ -728,9 +726,29 @@ Objects of this type can hold references to any object, but lack many of the adv
 
 
 ## Polymorphism
-a person at the same time can have different characteristics. Like a man at the same time is a father, a husband, an employee. So the same person posses different behavior in different situations. This is called polymorphism.ike we specified in the previous chapter; Inheritance lets us inherit attributes and methods from another class. Polymorphism uses those methods to perform different tasks. This allows us to perform a single action in different ways.
+A reference variable is polymorphic when it can refer to objects from different classes at different points in the code.  Inheritance lets us inherit attributes and methods from another class. Polymorphism uses those methods to perform different tasks. This allows us to perform a single action in different ways. code: For example, think of a superclass called Animal that has a method called animalSound(). Subclasses of Animals could be Pigs, Cats, Dogs, Birds - And they also have their own implementation of an animal sound (the pig oinks, and the cat meows, etc.):
 
+``` java 
+ }
+    class Animal {
+  public void animalSound() {
+    System.out.println("The animal makes a sound");
+  }
+}
 
+class Pig extends Animal {
+  public void animalSound() {
+    System.out.println("The pig says: wee wee");
+  }
+}
+
+class Dog extends Animal {
+  public void animalSound() {
+    System.out.println("The dog says: bow wow");
+  }
+}
+    }
+```
 
 
 
