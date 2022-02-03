@@ -575,10 +575,10 @@ public class Password extends Generics {
 ```
 
 ## Static methods, Class methods
-Static methods cant change the value of static variables. 
+Static methods cant access  the value of static variables. 
 https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
 mport java.io.*;
-```
+``` java
 class Geek {
 
 	public static String geekName = "";
@@ -610,7 +610,7 @@ class GFG {
 ## This key word 
 The key work "this" refers to the object the called the current method or constructor. other dog breed is the parameter here. this.breed is is referred to the object same bread 
 https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
-```
+``` java
 this.variable = variable
 ```
 ## Main method tester method 
@@ -623,7 +623,7 @@ Tests are methods of the test class where each test tests an individual unit
 ```
 ## Inheritance and extends 
 Extends: In Java, the extends keyword is used to indicate that the class which is being defined is derived from the base class using inheritance. So basically, extends keyword is used to extend the functionality of the parent class to the subclass.
-```
+``` java
 class One {
     public void methodOne()
     {
