@@ -557,6 +557,7 @@ class Student {
 ```
 ## Static variables, Class variables
 Static variables are the same thing as class variables! static variables belong to the class and all the objects of the class share a single static variable. only a single copy of static variable is created and shared among all the instances of the class.
+``` jave
 import java.util.ArrayList;
 import java.util.Random;
 
@@ -648,7 +649,7 @@ class Two extends One {
 A subclass inherits all the members (fields, methods, and nested classes) from its superclass. Constructors are not members, so they are not inherited by subclasses. The super keyword in Java is a reference variable which is used to refer immediate parent class object. 
 https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
 
-```
+``` java
 public class Employee extends Person
 {
     public Employee()
@@ -672,7 +673,7 @@ default:
 ## Overloading a method, same name different parameters
 Overloading happens when you have two methods with the same name but different signatures (or arguments).
 
-```
+``` java 
 public class Area {
     public double area(double s) {
         double area = s * s;
@@ -700,7 +701,7 @@ The use for abstract classes and methods are for security because they hide some
 ## Object superclass methods: toString(), compare(), clone()
 These things are at the top of the list and are most important. These super class methods are at the top of the chain and control basically everything. 
 
-```
+``` java 
  }
     @Override
     public String toString() {
