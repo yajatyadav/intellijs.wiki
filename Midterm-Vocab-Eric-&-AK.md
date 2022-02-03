@@ -686,8 +686,10 @@ public class Area {
    }
 }
 ```
+have 2 double areas
 ## Overriding a method, same signature of a method
-Overriding is a feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes.
+Overriding is a feature that happens when a public method in a sub class has the same method signature as the super class. The perform in the superclass will be overridden in this case. 
+https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
 Example:
 Class Rectangle with area method that returns length * width
 Class Square extends Rectangle with area method that returns side ^ 2
@@ -695,7 +697,16 @@ Class Square extends Rectangle with area method that returns side ^ 2
 ## Abstract Class, Abstract Method
 Abstract Class: a restricted class that can’t create objects – Uses inheritance instead. 
 Abstract Method: can only be used inside of abstract classes and they don’t have bodies – they are provided by the subclass instead
-The use for abstract classes and methods are for security because they hide some details and only show important detail
+The use for abstract classes and methods are for security because they hide some details and only show important detail. 
+
+``` java 
+ abstract class Animal {
+  public abstract void animalSound();
+  public void sleep() {
+    System.out.println("Zzz");
+  }
+
+```
 
 
 ## Object superclass methods: toString(), compare(), clone()
@@ -718,7 +729,7 @@ Objects of this type can hold references to any object, but lack many of the adv
 
 ## Polymorphism
 a person at the same time can have different characteristics. Like a man at the same time is a father, a husband, an employee. So the same person posses different behavior in different situations. This is called polymorphism.ike we specified in the previous chapter; Inheritance lets us inherit attributes and methods from another class. Polymorphism uses those methods to perform different tasks. This allows us to perform a single action in different ways.
-https://www.youtube.com/watch?v=Ft88V_rDO4I 
+
 
 
 
