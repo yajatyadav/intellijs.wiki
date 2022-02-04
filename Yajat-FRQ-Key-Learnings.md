@@ -369,3 +369,4 @@ public class Payroll {
 * I also used a tester method where I created an instance of the class and tested all of the methods
 
 **Unit 7**
+
