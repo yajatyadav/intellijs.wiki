@@ -13,7 +13,7 @@ public LightSequence(String seq){
   sequence = seq;
 }
 
- 
+
 
 
 public String insertSegment(String segment, int ind){
@@ -421,3 +421,55 @@ public void setAvailableUserNames(String[] usedNames){
 * different ArrayList methods (add, remove) to check and compare specific values
 * used an enhanced for loop with String.equals()
 * learned how to manage the index to ensure that each item was check in an ArrayList if an item was deleted
+
+**Unit 8**
+
+``` java
+public Plot getHighestYield(String c){
+int highestYield = 0;
+Plot bestplot = farmPlots[0][0];
+
+
+for(int row = 0; row < farmPlots.length; row++){
+  for(int col  = 0; col < farmPlots[1].length; col++){
+    if(farmPlots[row][col].getCropType().equals(c) && farmPlots[row][col].getCropYield() > highestYield){
+      highestYield = farmPlots[row][col].getCropYield();
+      bestplot = farmPlots[row][col];
+    }
+    
+    }
+  }
+
+return bestplot;
+
+}
+
+```
+
+* In this FRQ, I practiced using two for loops to traverse a 2d array
+* I learned how a 2D array is an array of arrays, and how to index row and columns using that knowledge
+* Used compound boolean expressions to check multiple conditions
+* Checked and modified values in a 2d array by using row and col indeces
+
+``` java
+public boolean sameCrop(int col){
+  String type = farmPlots[0][col].getCropType();
+
+for(int row = 0; row < farmPlots.length; row++){
+  if(!(farmPlots[row][col].equals(type))){
+    return false;
+  }
+
+}
+return true;
+
+}
+
+}
+
+```
+* Here, I wrote a method that could traverse down a specific column of a 2d array and check the values
+* practiced Boolean algebra and String methods
+
+
+ 
