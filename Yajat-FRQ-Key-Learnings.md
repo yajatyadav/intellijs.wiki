@@ -601,3 +601,43 @@ public class Elephant extends Herbivore{
 
 
 **Unit 10**
+
+``` java
+
+public class NumberSystem {
+    public static int gcf(int a, int b){
+        if(a%b == 0){
+            return b;
+        }
+        else{
+            return(gcf(b,a%b));
+        }
+    }
+
+    public static void reduceFraction(int numerator, int denominator){
+
+        if (numerator%denominator == 0){
+            System.out.println(numerator + "/" + denominator + " reduces to " + numerator/denominator);
+        }
+
+        else{
+            int new_numerator = numerator/gcf(numerator, denominator);
+            int new_denominator = denominator/gcf(numerator, denominator);
+            System.out.println(numerator + "/" + denominator + " reduces to " + new_numerator + "/" + new_denominator);
+        }
+    }
+
+    public static void main(String[] args){
+        NumberSystem.reduceFraction(500, 36);
+    }
+
+}
+
+```
+* In this unit, I practiced using recursion to create an algorithm
+* using the given math knowledge, I wrote the GCF function to find the greatest common factor b/w 2 numbers
+* In this function, I used if else statements, with the if containing the base case (remainder = 0)  and the else containing the recursive call with new parameters
+* using the GCF function, I wrote a fraction reducing method
+* again, the if had the base case that fraction is already reduced (remainder b/w num and denom is 0) to return the original fraction
+* the else contained a call to GCF with the numerator and denominator, which would keep recursing until it found the GCF, and then use this info to reduce the fraction and then print it
+* Used a main method to test the function with different fractions
