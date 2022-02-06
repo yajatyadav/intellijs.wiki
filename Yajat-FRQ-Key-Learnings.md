@@ -471,5 +471,133 @@ return true;
 * Here, I wrote a method that could traverse down a specific column of a 2d array and check the values
 * practiced Boolean algebra and String methods
 
-
+**Unit 9**
  
+``` java
+class PictureBook extends Book{
+    private String illustrator;
+
+    public PictureBook(String t, String a, String illustrator){
+      super(t, a);
+      this.illustrator = illustrator;
+      
+    }
+
+    public void printBookInfo(){
+      super.printBookInfo();
+      System.out.println(" and illustrated by " + illustrator);
+      }
+  
+  // part b
+  public static void main(String[] args){
+    ArrayList<Book> myLibrary = new ArrayList<Book>();
+    Book book1 = new Book("Frankenstein", "Mary Shelley");
+    Book book2 = new PictureBook("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
+    myLibrary.add(book1);
+    myLibrary.add(book2);
+
+  }
+  
+  
+  
+  }
+
+
+```
+
+* In this FRQ, I practiced class inheritance
+* used the extends keyword to create a child class
+* created a subclass constructor that contains a reference to the super constructor to initialize the variables inherited from the parent class
+* used the this keyword in the constructor
+* Wrote a print method that overrrid superclass's method implementation, and called the super method inside it as well (using super keyword)
+* practiced creating an ArrayList of Objects, and adding both parent and subclass objects to this arraylist, by having the declared type be different from the constructor (late binding)
+
+``` java
+
+
+
+// book listing class for unit 9, frq 1, part c
+class BookListing{
+    private Book book;
+    private double price;
+
+    public BookListing(Book b, double d){
+        book = b;
+        price = d;
+
+    }
+
+    public void printDescription(){
+        book.printBookInfo();
+        System.out.println(", " + price);
+    }
+
+    public static void main(String[] args){
+        Book book1 = new Book("Frankenstein", "Mary Shelley");
+        Book book2 = new PictureBook("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
+        BookListing listing1 = new BookListing(book1, 10.99);
+        listing1.printDescription();
+        BookListing listing2 = new BookListing(book2, 12.99);
+        listing2.printDescription();
+    }
+}
+
+```
+* In this part, I implemented the subclasses' methods in a new class to have different print messages be displayed, based on which printBookInfo method was called upon runtime (parent class method or subclass overridden method)
+
+
+**Unit 9**
+
+``` java
+
+public class Animal {
+    private String diet;
+    private String species;
+    private String name;
+
+    public Animal(String d, String s, String n){
+        diet = d;
+        species = s;
+        name = n;
+    }
+
+    public String toString(){
+        return(name + " the " + species + " is a " + diet);
+
+    }
+}
+
+```
+* In this part, I revised the anatomy of a class, creating a constructor and writing a method based on the instance variables 
+
+``` java
+
+public class Herbivore extends Animal{
+    public Herbivore(String species, String name){
+        super("herbivore", species, name);
+    }
+}
+```
+* Here, I practiced Inheritance in Java
+* Specifically, I wrote the child class constructor to call the super constructor with specific parameters unique to the child class's implementation
+
+``` java
+public class Elephant extends Herbivore{
+    private double tusk_length;
+    public Elephant(String name, double tusk){
+        super("elephant", name);
+        tusk_length = tusk;
+
+    }
+
+    public String toString(){
+        return super.toString() + " with tusks " + tusk_length + " meters long";
+    }
+}
+
+```
+* Continued to practice inheritance, created a child class of a child class, and created a constructor referring to the parent class's constructor
+* also wrote a method that called on the parent class's toString method (using super keyword), which it inherited from its parent class (Animal class)
+
+
+**Unit 10**
