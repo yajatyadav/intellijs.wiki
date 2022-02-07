@@ -28,7 +28,7 @@ public void Part2 () {
   }
 ```
 More code 
-`` java
+``` java
 public DinnerParty (boolean reserve, int select) {
 
       rsvp = reserve;
