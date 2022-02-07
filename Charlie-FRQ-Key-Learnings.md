@@ -510,36 +510,26 @@ public boolean sameCrop(int col){
 
 **Unit 9**
  
-``` java
-class PictureBook extends Book{
-    private String illustrator;
-
-    public PictureBook(String t, String a, String illustrator){
-      super(t, a);
-      this.illustrator = illustrator;
-      
-    }
-
-    public void printBookInfo(){
-      super.printBookInfo();
-      System.out.println(" and illustrated by " + illustrator);
-      }
-  
-  // part b
+import java.util.ArrayList;
+class frq9pic extends frq9{
+  private String illustrator;
+  public frq9pic(String t, String a, String i){
+    super(t, a);
+    illustrator = i;
+  }
+  public void printBookInfo(){
+    super.printBookInfo();
+    System.out.println(" and illustrated by " + illustrator);
+  }
   public static void main(String[] args){
-    ArrayList<Book> myLibrary = new ArrayList<Book>();
-    Book book1 = new Book("Frankenstein", "Mary Shelley");
-    Book book2 = new PictureBook("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
+    ArrayList<frq9> myLibrary = new ArrayList<frq9>();
+    frq9 book1 = new frq9("Frankenstein", "Mary Shelley");
+    frq9 book2 = new frq9pic("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
     myLibrary.add(book1);
     myLibrary.add(book2);
 
-  }
-  
-  
-  
-  }
-
-
+  }  
+}
 ```
 
 * In this FRQ, I practiced class inheritance
@@ -554,31 +544,26 @@ class PictureBook extends Book{
 
 
 // book listing class for unit 9, frq 1, part c
-class BookListing{
-    private Book book;
-    private double price;
-
-    public BookListing(Book b, double d){
-        book = b;
-        price = d;
-
+class frq9list{
+  private frq9 book;
+  private double price;
+  public frq9list(frq9 book, double price){
+    book = book;
+    price = price;
+  }
+  public void printDescription(){
+    book.printBookInfo();
+    System.out.println(", " + price);
     }
-
-    public void printDescription(){
-        book.printBookInfo();
-        System.out.println(", " + price);
-    }
-
-    public static void main(String[] args){
-        Book book1 = new Book("Frankenstein", "Mary Shelley");
-        Book book2 = new PictureBook("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
-        BookListing listing1 = new BookListing(book1, 10.99);
-        listing1.printDescription();
-        BookListing listing2 = new BookListing(book2, 12.99);
-        listing2.printDescription();
-    }
-}
-
+  public static void main(String[] args){
+    frq9 book1 = new frq9("Frankenstein", "Mary Shelley");
+    frq9pic book2 = new frq9pic("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
+    frq9list listing1 = new frq9list(book1, 10.99);
+    listing1.printDescription();
+    frq9list listing2 = new frq9list(book2, 12.99);
+    listing2.printDescription();
+  }
+}  
 ```
 * In this part, I implemented the subclasses' methods in a new class to have different print messages be displayed, based on which printBookInfo method was called upon runtime (parent class method or subclass overridden method)
 
@@ -588,22 +573,21 @@ class BookListing{
 ``` java
 
 public class Animal {
-    private String diet;
+    private String eats;
     private String species;
     private String name;
 
-    public Animal(String d, String s, String n){
-        diet = d;
+    public Animal(String e, String s, String n){
+        eats = e;
         species = s;
         name = n;
     }
 
     public String toString(){
-        return(name + " the " + species + " is a " + diet);
+        return(name + " the " + species + " is a " + eats);
 
     }
 }
-
 ```
 * In this part, I revised the anatomy of a class, creating a constructor and writing a method based on the instance variables 
 
@@ -620,15 +604,15 @@ public class Herbivore extends Animal{
 
 ``` java
 public class Elephant extends Herbivore{
-    private double tusk_length;
-    public Elephant(String name, double tusk){
+    private int tusklength;
+    public Elephant(String name, int tl){
         super("elephant", name);
-        tusk_length = tusk;
+        tusklength = tl;
 
     }
 
     public String toString(){
-        return super.toString() + " with tusks " + tusk_length + " meters long";
+        return super.toString() + " with tusks that are " + tusklength + " meters long";
     }
 }
 
@@ -640,8 +624,7 @@ public class Elephant extends Herbivore{
 **Unit 10**
 
 ``` java
-
-public class NumberSystem {
+public class frq10 {
     public static int gcf(int a, int b){
         if(a%b == 0){
             return b;
@@ -651,25 +634,20 @@ public class NumberSystem {
         }
     }
 
-    public static void reduceFraction(int numerator, int denominator){
+    public static String reduceFraction(int numerator, int denominator){
 
         if (numerator%denominator == 0){
-            System.out.println(numerator + "/" + denominator + " reduces to " + numerator/denominator);
+            return (numerator + "/" + denominator + " reduces to " + numerator/denominator);
         }
 
         else{
-            int new_numerator = numerator/gcf(numerator, denominator);
-            int new_denominator = denominator/gcf(numerator, denominator);
-            System.out.println(numerator + "/" + denominator + " reduces to " + new_numerator + "/" + new_denominator);
+            int numerator2 = numerator/gcf(numerator, denominator);
+            int denominator2 = denominator/gcf(numerator, denominator);
+            return (numerator + "/" + denominator + " reduces to " + numerator2 + "/" + denominator2);
         }
     }
 
-    public static void main(String[] args){
-        NumberSystem.reduceFraction(500, 36);
-    }
-
 }
-
 ```
 * In this unit, I practiced using recursion to create an algorithm
 * using the given math knowledge, I wrote the GCF function to find the greatest common factor b/w 2 numbers
