@@ -458,24 +458,31 @@ public void setAvailableUserNames(String[] usedNames){
 
 ``` java
 public Plot getHighestYield(String c){
-int highestYield = 0;
-Plot bestplot = farmPlots[0][0];
 
+  Plot plot = null;
 
-for(int row = 0; row < farmPlots.length; row++){
-  for(int col  = 0; col < farmPlots[1].length; col++){
-    if(farmPlots[row][col].getCropType().equals(c) && farmPlots[row][col].getCropYield() > highestYield){
-      highestYield = farmPlots[row][col].getCropYield();
-      bestplot = farmPlots[row][col];
-    }
-    
-    }
+  int highest = this.farmPlots[0][0].getCropYield();
+
+  for(int i=0;i<4;i++){
+    for(int j=0;j<3;j++){
+      if(farmPlots[i][j].getCropType().equalsIgnoreCase(c) && farmPlots[i][j].getCropYield()>highest){
+        highest = farmPlots[i][j].getCropYield();
+        plot = farmPlots[i][j];
+         }
+
+      }
+
+   }
+
+  if(plot != null){
+    return plot;
   }
 
-return bestplot;
+  else{
+    return null;
+  }
 
 }
-
 ```
 
 * In this FRQ, I practiced using two for loops to traverse a 2d array
@@ -485,18 +492,16 @@ return bestplot;
 
 ``` java
 public boolean sameCrop(int col){
-  String type = farmPlots[0][col].getCropType();
+  boolean hello = true;
+  String crop = farmPlots[0][col].getCropType();
+  for (int i = 0; i<4; i++){
+    if(!farmPlots[i][col].getCropType().equalsIgnoreCase(crop)){
+      hello = false;
+      break;
 
-for(int row = 0; row < farmPlots.length; row++){
-  if(!(farmPlots[row][col].equals(type))){
-    return false;
+    }
   }
-
-}
-return true;
-
-}
-
+  return hello;
 }
 
 ```
