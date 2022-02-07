@@ -650,9 +650,8 @@ public class frq10 {
 }
 ```
 * In this unit, I practiced using recursion to create an algorithm
-* using the given math knowledge, I wrote the GCF function to find the greatest common factor b/w 2 numbers
+* using the given math knowledge, I wrote the GCF function to find the greatest common factor between 2 numbers
 * In this function, I used if else statements, with the if containing the base case (remainder = 0)  and the else containing the recursive call with new parameters
 * using the GCF function, I wrote a fraction reducing method
 * again, the if had the base case that fraction is already reduced (remainder b/w num and denom is 0) to return the original fraction
 * the else contained a call to GCF with the numerator and denominator, which would keep recursing until it found the GCF, and then use this info to reduce the fraction and then print it
-* Used a main method to test the function with different fractions
