@@ -2,7 +2,11 @@
 
 **Link:** [https://replit.com/@elw55555/Unit10Q1-Recursion-Searching-Sorting](https://replit.com/@elw55555/Unit10Q1-Recursion-Searching-Sorting)
 
-**Reflection:**
+**Reflection:** This unit, I used recursion to make a call to an algorithm that finds the gcf of two numbers to simply fractions. 
+
+* I applied mathematical knowledge that to simplify a fraction, we divide the numerator and the denominator by their gcf. A main method was then used to make a call to the method reduceFraction to reduce a set of fractions to print them out.
+
+* A set of if-else statements were made so that if the denominator was greater than 1, it would produce a fraction. If the denominator was one or less, it would use division and return a whole number.
 
 ## Unit 9 Inheritance (Overrides, References, Constructors)
 
@@ -10,7 +14,14 @@
 
 [https://replit.com/@elw55555/Unit9Q2-Inheritance-Overrides-References-Constructors](https://replit.com/@elw55555/Unit9Q2-Inheritance-Overrides-References-Constructors)
 
-**Reflection:**
+**Reflection:** In this unit, both FRQs involved using the keyword "extends" to create child classes that can reference variables multiple times. 
+
+* Parametrized and base constructors were used to set up info about the books in Book.java, BookListing.java, and PictureBook.java.
+* Found out that when I extend classes using "extends," I must create the files in order. For example, I had the class Herbivore extends Animal, and then the class Elephant extends Herbivore. However, when I made the Elephant file first, and then I tried to extend Herbivore to it and then Extend Animal to Herbivore, it did not work. I copy-pasted all the code and created the files with the classes of Animal, Herbivore, and Elephant and it worked.
+* This applied the previous unit's ideas where I implemented the subclasses' methods to print different messages.
+* Scanners were implemented in order to acquire an input of the book name, author, illustrator, and price.
+* What I found interesting was a bug when using scanners with Doubles where it would mess up the next scanner, but String would not.
+
 
 ## Unit 8 2D Arrays
 
