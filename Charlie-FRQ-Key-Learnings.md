@@ -389,31 +389,45 @@ public void computeWages(double fixedWage, double perItemWage) {
 **Unit 7**
 
 ``` java
-public class UserName
+import java.util.ArrayList;
+
+public class frq7
 
 {
+
+// The list of possible user names, based on a user’s first and last names and initialized by the constructor.
+
 private ArrayList<String> possibleNames;
 
+ 
 
-public UserName(String firstName, String lastName){ 
-  
-  for(int x = 1; x <= firstName.length(); x++){
+/** Constructs a UserName object as described in part (a).
+
+* Precondition: firstName and lastName have length greater than 0
+
+* and contain only uppercase and lowercase letters.
+
+*/
+
+public frq7(String firstName, String lastName){
+  for(int x = firstName.length();x >= 1;x--){
     possibleNames.add(lastName + firstName.substring(0,x));
   }
-}
+} 
+
+
 
  
 
 /** Returns true if arr contains name, and false otherwise. */
 
 public boolean isUsed(String name, String[] arr){
-  for (String s : arr){
-    if(s.equals(name)){
+  for(String x: arr){
+    if (name.equals(x)){
       return true;
     }
   }
   return false;
-
 }
 
  
@@ -423,10 +437,10 @@ public boolean isUsed(String name, String[] arr){
 */
 
 public void setAvailableUserNames(String[] usedNames){
-  for(int s = 0; s < possibleNames.size(); s++){
-    if(isUsed(possibleNames.get(s), usedNames)){
-      possibleNames.remove(s);
-      s--;
+  for(int x = 0; x < possibleNames.size(); x++){
+    if (isUsed(possibleNames.get(x) , usedNames)){
+      possibleNames.remove(x);
+      x--;
 
     }
   }
