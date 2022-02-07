@@ -30,7 +30,7 @@
 
 [https://replit.com/@elw55555/Unit6Q2-Arrays](https://replit.com/@elw55555/Unit6Q2-Arrays)
 
-**Reflection: **
+**Reflection:**
 
 ## Unit 5 Writing Classes
 
