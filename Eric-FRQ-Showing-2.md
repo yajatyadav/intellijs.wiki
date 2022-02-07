@@ -49,7 +49,11 @@
 
 [https://replit.com/@elw55555/Unit6Q2-Arrays](https://replit.com/@elw55555/Unit6Q2-Arrays)
 
-**Reflection:**
+**Reflection:** This used arrays for assigning the different words for the first question and then different wages for different employees for the second question.
+
+* Used for loops to go through the list and check the last free characters  and add "ing."
+* Used for loops for the second part to firstly find the total bonus wage through an average.
+* Found the cutoff for the bonus wage and then used if statements to see each employee's wage and then apply the bonus wage if they met the threshold then find each employee's final wage.
 
 ## Unit 5 Writing Classes
 
