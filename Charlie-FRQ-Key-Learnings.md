@@ -385,6 +385,7 @@ public void computeWages(double fixedWage, double perItemWage) {
 * I also used math operators to return a value from the method computeBonusThreshhold
 * Used a loop to find the average items sold to return that value
 * Used a for loop and conditionals to set the values in an array
+
 **Unit 7**
 
 ``` java
