@@ -27,7 +27,11 @@
 
 **Link:** [https://replit.com/@elw55555/Unit8Q1-2D-Arrays](https://replit.com/@elw55555/Unit8Q1-2D-Arrays)
 
-**Reflection:**
+**Reflection:** This FRQ focused on using for-loops to traverse and manage 2D arrays.
+
+* The focus of 2D arrays as a program to be implemented with a farm plot with grids to measure the crop yields really helped my understanding of 2D arrays on how to index all the rows and columns and access data in it.
+* Helped learn the concept of using for loops inside for loops for determining the maxyield.
+* Applied previous unit concepts of boolean statements.
 
 ## Unit 7 Arraylists
 
