@@ -32,12 +32,16 @@
 * The focus of 2D arrays as a program to be implemented with a farm plot with grids to measure the crop yields really helped my understanding of 2D arrays on how to index all the rows and columns and access data in it.
 * Helped learn the concept of using for loops inside for loops for determining the maxyield.
 * Applied previous unit concepts of boolean statements.
+* Applied knowledge of creating classes in initializing all the variables in the Plot.java file.
 
 ## Unit 7 Arraylists
 
 **Link:** [https://replit.com/@elw55555/Unit7Q1-Arraylists](https://replit.com/@elw55555/Unit7Q1-Arraylists)
 
-**Reflection:**
+**Reflection:** This unit I focused on distinguishing arraylists from arrays and traversing them to recognize the differences.
+
+* Used for loops traverse through the arraylists to apply the same change to all of the items in the arraylist.
+* Used the if and else statements to check the possibleNames and compare values.
 
 ## Unit 6 Arrays
 
