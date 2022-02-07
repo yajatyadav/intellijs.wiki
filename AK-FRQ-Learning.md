@@ -1,5 +1,6 @@
-repel: https://replit.com/@Akprathipati/AllFRQs#LightSequence.java
-Frq 2
+repel: https://replit.com/@AkshitPrathipat/BurlywoodStylishDisks#Main.java
+
+# Frq 2
 I think understanding the format of how the FRQ works was quite a challenge at first. I was able to use some of the things I learned in unit 5 like constructors and class notation. 
 * I also learned how to manipulate strings in this FRQ as well to create the new string function
 * I also learned how to use the math class to perform computations 
