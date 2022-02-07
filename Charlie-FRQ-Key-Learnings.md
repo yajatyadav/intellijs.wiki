@@ -385,3 +385,276 @@ public void computeWages(double fixedWage, double perItemWage) {
 * I also used math operators to return a value from the method computeBonusThreshhold
 * Used a loop to find the average items sold to return that value
 * Used a for loop and conditionals to set the values in an array
+**Unit 7**
+
+``` java
+public class UserName
+
+{
+private ArrayList<String> possibleNames;
+
+
+public UserName(String firstName, String lastName){ 
+  
+  for(int x = 1; x <= firstName.length(); x++){
+    possibleNames.add(lastName + firstName.substring(0,x));
+  }
+}
+
+ 
+
+/** Returns true if arr contains name, and false otherwise. */
+
+public boolean isUsed(String name, String[] arr){
+  for (String s : arr){
+    if(s.equals(name)){
+      return true;
+    }
+  }
+  return false;
+
+}
+
+ 
+
+/** Removes strings from possibleNames that are found in usedNames as described in part (b).
+
+*/
+
+public void setAvailableUserNames(String[] usedNames){
+  for(int s = 0; s < possibleNames.size(); s++){
+    if(isUsed(possibleNames.get(s), usedNames)){
+      possibleNames.remove(s);
+      s--;
+
+    }
+  }
+
+}
+
+}
+```
+* I learned how to use a for loop to traverse an ArrayList
+* different ArrayList methods (add, remove) to check and compare specific values
+* used an enhanced for loop with String.equals()
+* learned how to manage the index to ensure that each item was check in an ArrayList if an item was deleted
+
+**Unit 8**
+
+``` java
+public Plot getHighestYield(String c){
+int highestYield = 0;
+Plot bestplot = farmPlots[0][0];
+
+
+for(int row = 0; row < farmPlots.length; row++){
+  for(int col  = 0; col < farmPlots[1].length; col++){
+    if(farmPlots[row][col].getCropType().equals(c) && farmPlots[row][col].getCropYield() > highestYield){
+      highestYield = farmPlots[row][col].getCropYield();
+      bestplot = farmPlots[row][col];
+    }
+    
+    }
+  }
+
+return bestplot;
+
+}
+
+```
+
+* In this FRQ, I practiced using two for loops to traverse a 2d array
+* I learned how a 2D array is an array of arrays, and how to index row and columns using that knowledge
+* Used compound boolean expressions to check multiple conditions
+* Checked and modified values in a 2d array by using row and col indeces
+
+``` java
+public boolean sameCrop(int col){
+  String type = farmPlots[0][col].getCropType();
+
+for(int row = 0; row < farmPlots.length; row++){
+  if(!(farmPlots[row][col].equals(type))){
+    return false;
+  }
+
+}
+return true;
+
+}
+
+}
+
+```
+* Here, I wrote a method that could traverse down a specific column of a 2d array and check the values
+* practiced Boolean algebra and String methods
+
+**Unit 9**
+ 
+``` java
+class PictureBook extends Book{
+    private String illustrator;
+
+    public PictureBook(String t, String a, String illustrator){
+      super(t, a);
+      this.illustrator = illustrator;
+      
+    }
+
+    public void printBookInfo(){
+      super.printBookInfo();
+      System.out.println(" and illustrated by " + illustrator);
+      }
+  
+  // part b
+  public static void main(String[] args){
+    ArrayList<Book> myLibrary = new ArrayList<Book>();
+    Book book1 = new Book("Frankenstein", "Mary Shelley");
+    Book book2 = new PictureBook("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
+    myLibrary.add(book1);
+    myLibrary.add(book2);
+
+  }
+  
+  
+  
+  }
+
+
+```
+
+* In this FRQ, I practiced class inheritance
+* used the extends keyword to create a child class
+* created a subclass constructor that contains a reference to the super constructor to initialize the variables inherited from the parent class
+* used the this keyword in the constructor
+* Wrote a print method that overrrid superclass's method implementation, and called the super method inside it as well (using super keyword)
+* practiced creating an ArrayList of Objects, and adding both parent and subclass objects to this arraylist, by having the declared type be different from the constructor (late binding)
+
+``` java
+
+
+
+// book listing class for unit 9, frq 1, part c
+class BookListing{
+    private Book book;
+    private double price;
+
+    public BookListing(Book b, double d){
+        book = b;
+        price = d;
+
+    }
+
+    public void printDescription(){
+        book.printBookInfo();
+        System.out.println(", " + price);
+    }
+
+    public static void main(String[] args){
+        Book book1 = new Book("Frankenstein", "Mary Shelley");
+        Book book2 = new PictureBook("The Wonderful Wizard of Oz", "L. Frank Baum", "W.W. Denslow");
+        BookListing listing1 = new BookListing(book1, 10.99);
+        listing1.printDescription();
+        BookListing listing2 = new BookListing(book2, 12.99);
+        listing2.printDescription();
+    }
+}
+
+```
+* In this part, I implemented the subclasses' methods in a new class to have different print messages be displayed, based on which printBookInfo method was called upon runtime (parent class method or subclass overridden method)
+
+
+**Unit 9**
+
+``` java
+
+public class Animal {
+    private String diet;
+    private String species;
+    private String name;
+
+    public Animal(String d, String s, String n){
+        diet = d;
+        species = s;
+        name = n;
+    }
+
+    public String toString(){
+        return(name + " the " + species + " is a " + diet);
+
+    }
+}
+
+```
+* In this part, I revised the anatomy of a class, creating a constructor and writing a method based on the instance variables 
+
+``` java
+
+public class Herbivore extends Animal{
+    public Herbivore(String species, String name){
+        super("herbivore", species, name);
+    }
+}
+```
+* Here, I practiced Inheritance in Java
+* Specifically, I wrote the child class constructor to call the super constructor with specific parameters unique to the child class's implementation
+
+``` java
+public class Elephant extends Herbivore{
+    private double tusk_length;
+    public Elephant(String name, double tusk){
+        super("elephant", name);
+        tusk_length = tusk;
+
+    }
+
+    public String toString(){
+        return super.toString() + " with tusks " + tusk_length + " meters long";
+    }
+}
+
+```
+* Continued to practice inheritance, created a child class of a child class, and created a constructor referring to the parent class's constructor
+* also wrote a method that called on the parent class's toString method (using super keyword), which it inherited from its parent class (Animal class)
+
+
+**Unit 10**
+
+``` java
+
+public class NumberSystem {
+    public static int gcf(int a, int b){
+        if(a%b == 0){
+            return b;
+        }
+        else{
+            return(gcf(b,a%b));
+        }
+    }
+
+    public static void reduceFraction(int numerator, int denominator){
+
+        if (numerator%denominator == 0){
+            System.out.println(numerator + "/" + denominator + " reduces to " + numerator/denominator);
+        }
+
+        else{
+            int new_numerator = numerator/gcf(numerator, denominator);
+            int new_denominator = denominator/gcf(numerator, denominator);
+            System.out.println(numerator + "/" + denominator + " reduces to " + new_numerator + "/" + new_denominator);
+        }
+    }
+
+    public static void main(String[] args){
+        NumberSystem.reduceFraction(500, 36);
+    }
+
+}
+
+```
+* In this unit, I practiced using recursion to create an algorithm
+* using the given math knowledge, I wrote the GCF function to find the greatest common factor b/w 2 numbers
+* In this function, I used if else statements, with the if containing the base case (remainder = 0)  and the else containing the recursive call with new parameters
+* using the GCF function, I wrote a fraction reducing method
+* again, the if had the base case that fraction is already reduced (remainder b/w num and denom is 0) to return the original fraction
+* the else contained a call to GCF with the numerator and denominator, which would keep recursing until it found the GCF, and then use this info to reduce the fraction and then print it
+* Used a main method to test the function with different fractions
