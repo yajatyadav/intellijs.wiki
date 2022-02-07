@@ -382,3 +382,89 @@ and then return it to the user
       System.out.println("Employee wages:");
       pr.printwages();
 ```
+
+## **Unit 7**
+
+This unit focused on using arraylists and arrays, including traversing them to create a set of usernames.
+
+I started by creating an arraylist to store the names
+
+```
+private ArrayList<String> possibleNames = new ArrayList<>();
+```
+
+I then traversed it when changing the list of names
+
+```
+public void setAvailableUserNames(String[] usedNames){
+  for(int s = 0; s < possibleNames.size(); s++){
+```
+
+And with an enhanced for loop to check if a name was used
+
+```
+public boolean isUsed(String name, String[] arr){
+  // Enhanced for loop
+  for (String s : arr){
+```
+
+## **Unit 8**
+
+This FRQ used 2d arrays in creating a farm plot, and we traversed it to access information stored in it.  Nested for loops were very useful for this as well.
+
+I began by creating the plot.java file, with a constructor and getters to be used for the experimental plot.
+
+```    
+public Plot(String crop, int yield) {
+        this.cropType = crop;
+        this.cropYield = yield;
+    }
+
+    public String getCropType() {
+        return cropType;
+    }
+
+    public int getCropYield() {
+        return cropYield;
+    }
+```
+
+I then created a method to traverse the arrays to find the highest yield plot
+
+```
+public Plot getHighestYield(String c){
+        int m = farmPlots[0].length;
+        int max_yield = 0;
+        Plot p = null;
+        for (Plot[] farmPlot : farmPlots){
+            for (int j = 0; j < m; j++) {
+                if (farmPlot[j].getCropType().equals(c) && farmPlot[j].getCropYield() > max_yield) {
+                    max_yield = farmPlot[j].getCropYield();
+                    p = farmPlot[j];
+                }
+            }
+        }
+        return p;
+    }
+```
+
+and to check if crops were the same
+
+```
+    public boolean sameCrop(int col){
+        int n = farmPlots.length;
+        for (int i = 1; i < n; i++){
+            if (farmPlots[i][col] != farmPlots[i][0]){
+                return false;
+            }
+        }
+        return true;
+    }
+```
+
+## **Unit 9**
+
+This unit was primarily about inheritance involving overrides, references, and constructors. 
+
+
+
