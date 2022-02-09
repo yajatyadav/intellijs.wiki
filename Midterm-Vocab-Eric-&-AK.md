@@ -556,60 +556,24 @@ class Student {
 
 ```
 ## Static variables, Class variables
-Static variables are the same thing as class variables! static variables belong to the class and all the objects of the class share a single static variable. only a single copy of static variable is created and shared among all the instances of the class.
-``` jave
-import java.util.ArrayList;
-import java.util.Random;
+Static variables are the same thing as class variables! static variables belong to the class and all the objects of the class share a single static variable. only a single copy of static variable is created and shared among all the instances of the class.We are able  to access numberofcirlces inside the method getnumberodgirlce because it was a static variable. 
+``` java
+static int numberofcircles; 
+static int getnumberofcircles () {
+      return numberofcircles; 
 
-public class Password extends Generics {
 
-    public enum KeyType {title, password}
-    public static Password.KeyType key = Password.KeyType.title;
-    private static final int number = 10;
-    private final String password;
-
-    public Password(String l)
-    {
-        this.setType("Password");
-        this.password = l;
-    }
 ```
 
 ## Static methods, Class methods
 Static methods cant access  the value of static variables. 
 https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
 mport java.io.*;
-``` java
-class Geek {
 
-	public static String geekName = "";
 
-	public static void geek(String name)
-	{
-		geekName = name;
-	}
-}
-
-class GFG {
-	public static void main(String[] args)
-	{
-
-		// Accessing the static method geek()
-		// and field by class name itself.
-		Geek.geek("vaibhav");
-		System.out.println(Geek.geekName);
-
-		// Accessing the static method geek()
-		// by using Object's reference.
-		Geek obj = new Geek();
-		obj.geek("mohit");
-		System.out.println(obj.geekName);
-	}
-}
-```
  
 ## This key word 
-The key work "this" refers to the object the called the current method or constructor. other dog breed is the parameter here. this.breed is is referred to the object same bread 
+The key work "this" refers to the object the called the current method or constructor. other dog breed is the parameter here. this.breed is is referred to the object same bread. Makes the code a lot more cohesive. 
 https://docs.google.com/document/d/1mZjaS2o231TclRTTpPlUk59qvbLcMOdmVDoRfgfIddY/edit?usp=sharing 
 ``` java
 this.variable = variable
@@ -654,20 +618,15 @@ public class Employee extends Person
 {
     public Employee()
     {
-        super(); // calls the Person() constructor
+        super(); // calls the Person() instance variable 
     }
     public Employee(String theName)
     {
-        super(theName); // calls Person(theName) constructor
+        super(theName); // calls Person(theName) instance variable 
     }
 }
 ```
-default:
-                output += super.getType() + ": " + this.password;
-        }
-        return output;
-    }
-```
+
 
 
 ## Overloading a method, same name different parameters
