@@ -17,6 +17,6 @@
 **College Database**
 * Already have working database with CRUD functionality
 * Can add on by connecting the database to other aspects: 
-1. Updating images to the slideshow as colleges are added/removed
-2. Using a College API to fetch the different deadline dates for a user's colleges in the database and populating the calendar using this info
+* * Updating images to the slideshow as colleges are added/removed
+* * Using a College API to fetch the different deadline dates for a user's colleges in the database and populating the calendar using this info
  
