@@ -19,4 +19,4 @@ The slideshows will be under the list on the college_list page of our website.  
 There'll be 2 slideshows; one for an image of the college linking to their website and one for text information about the college.
 
 ### Code plan
-To accomplish this, I'll be using an API with the college information and then write backend code to set up the slideshow with the user's colleges.  I'll then display it on frontend on the college_list page.
+To accomplish this, I'll likely be using javascript and jquery in order to receive user input and change the calendar based on that user input. Furthermore, with Yajat's login system, we will likely be using databases to implement user's calendars.
