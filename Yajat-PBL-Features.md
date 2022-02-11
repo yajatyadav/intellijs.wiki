@@ -1,4 +1,4 @@
-Contribution to PBL Project, Design ideas, and Code Plan
+### Contribution to PBL Project, Design ideas, and Code Plan
 
 **Login System and Sign Up**
 * We already have the HTML for a sign up page, with a button on the navbar to redirect
