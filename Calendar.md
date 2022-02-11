@@ -1,5 +1,5 @@
 ### Main Idea
-Adding a slideshow for pictures of colleges and information about them based on what the user inputs for their college choices
+Adding a calendar that will help clients keep track of due dates, and allow them to add events to certain days that they need to attend.
 
 ### Planned delivery schedule
 - Phase 1
@@ -12,7 +12,7 @@ Adding a slideshow for pictures of colleges and information about them based on 
      - Integrate it with the login system with Yajat
 
 ### Contribution to PBL Project
-Adding this feature to our project, the college application service, will allow users to easily access information about their selected colleges.  In addition, having more images and visuals on the page makes the site look better and more interactive for users.
+Adding this feature to our project, the college application service, will allow users to easily access information about certain selected colleges.  In addition, it will give users a timeline for when their due dates are and when to add / attend events
 
 ### Design ideas
 The slideshows will be under the list on the college_list page of our website.  This would make it easy to access while the user views their college choices.
