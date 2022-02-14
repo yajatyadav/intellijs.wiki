@@ -431,7 +431,7 @@ Binary searches: O(log n) - As the number of items in an array doubles, one extr
 ## Creating a Class:
 
 - Every class includes constructors, methods, and data fields.
-- An object that belongs to a class is called an instance of that class. Creating it is called instantiation.
+- An object that belongs to a class is called an instance of that class.
 
 - Constructors describes how to create an object of a class and initialize the object's instance variables.
 - It must match the name of its class.
@@ -491,7 +491,7 @@ public class CoingameAP {
 
     public CoingameAP(int s, int r) // overloaded constructor 
     {
-        startingCoins = s;
+        startingCoins = s; // set startingCoins to s 
         maxRounds = r;
     }
 
@@ -520,8 +520,7 @@ class Student {
   //Instance variable name
   private String name;
 
-  /** getName() example
-   *  @return name */
+ 
   public String getName()
   {
      return name;
