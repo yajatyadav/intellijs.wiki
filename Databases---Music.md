@@ -8,7 +8,8 @@
 ![](https://cdn.discordapp.com/attachments/832027121932697602/947756603128549396/unknown.png)
 ![](https://cdn.discordapp.com/attachments/832027121932697602/947756533511520286/unknown.png)
 ![](https://cdn.discordapp.com/attachments/832027121932697602/947756478645801000/unknown.png)
-
+![](https://cdn.discordapp.com/attachments/832027121932697602/947756317878132766/unknown.png)
+![](https://cdn.discordapp.com/attachments/832027121932697602/947756395359526942/unknown.png)
 
 # College Database
 * Working database with CRUD functionality
