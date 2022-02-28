@@ -17,6 +17,7 @@
 * Use thymeleaf (th:each and th:text) to create a table displaying all the college info
 
 ![](https://cdn.discordapp.com/attachments/832027121932697602/947756191998685234/unknown.png)
+![](https://cdn.discordapp.com/attachments/832027121932697602/947756013312966706/unknown.png)
 
 * Can add on by connecting the database to other aspects:
 * Updating images to the slideshow as colleges are added/removed
